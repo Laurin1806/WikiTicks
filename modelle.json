@@ -3039,7 +3039,17 @@
     "Alternde Leuchtmassen",
     "2011: 42 Millimeter, 2021: Kaliber 3285"
    ],
-   "dial": "Weiß"
+   "dial": "Weiß",
+   "lx": [
+    [
+     "gmt",
+     "1985: 16550 mit zweiter Zeitzone"
+    ],
+    [
+     "leuchtmasse",
+     "Tritium, »Swiss only« und Luminova"
+    ]
+   ]
   },
   {
    "id": "submariner",
@@ -3718,6 +3728,14 @@
     [
      "tiefsee-rekorde",
      "Rekordtiefe im Marianengraben"
+    ],
+    [
+     "leuchtmasse",
+     "Gilt-Zifferblätter, Radium und Tritium"
+    ],
+    [
+     "vintage-begriffe",
+     "Gilt-Zifferblätter, Radium und Tritium"
     ]
    ],
    "dial": "Schwarz",
@@ -4041,6 +4059,10 @@
     [
      "paul-newman-daytona",
      "»Paul Newman« und Rekord 2017"
+    ],
+    [
+     "tachymeter",
+     "1963: Tachymeter auf der Lünette"
     ]
    ],
    "dial": "Weiß, »Panda«",
@@ -5905,7 +5927,13 @@
    ],
    "dial": "Schwarz",
    "iref": "126600",
-   "irefs": "hoch"
+   "irefs": "hoch",
+   "lx": [
+    [
+     "heliumventil",
+     "1967: Heliumventil und »Double Red«"
+    ]
+   ]
   },
   {
    "id": "nautilus",
@@ -7061,6 +7089,10 @@
     [
      "weltzeit",
      "Louis Cottier und Ref. 1415 HU"
+    ],
+    [
+     "emaille",
+     "Cloisonné-Emaille"
     ]
    ],
    "dial": "Blau, guillochiert",
@@ -7237,6 +7269,10 @@
    "lx": [
     [
      "jahreskalender",
+     "Zwischen Datum und ewigem Kalender"
+    ],
+    [
+     "ewiger-kalender",
      "Zwischen Datum und ewigem Kalender"
     ]
    ],
@@ -7995,7 +8031,13 @@
    ],
    "dial": "Dunkelblau",
    "iref": "15210",
-   "irefs": "mittel"
+   "irefs": "mittel",
+   "lx": [
+    [
+     "minutenrepetition",
+     "Vom Dreizeiger zur Minutenrepetition"
+    ]
+   ]
   },
   {
    "id": "speedmaster",
@@ -8444,6 +8486,10 @@
     [
      "mondlandung",
      "1969: Mondlandung und Apollo 13"
+    ],
+    [
+     "master-chronometer",
+     "2021: Kaliber 3861 als Master Chronometer"
     ]
    ],
    "dial": "Schwarz",
@@ -8652,6 +8698,18 @@
     [
      "daniels",
      "2006: Co-Axial-Hemmung"
+    ],
+    [
+     "hemmung",
+     "2006: Co-Axial-Hemmung"
+    ],
+    [
+     "co-axial",
+     "2006: Co-Axial-Hemmung"
+    ],
+    [
+     "heliumventil",
+     "1993: Wellenmuster und Heliumventil"
     ]
    ],
    "dial": "Blau",
@@ -8842,6 +8900,10 @@
     [
      "tiefsee-rekorde",
      "2019: Ultra Deep im Marianengraben"
+    ],
+    [
+     "master-chronometer",
+     "2016: Master-Chronometer-Kaliber 8900"
     ]
    ],
    "dial": "Schwarz",
@@ -9008,7 +9070,17 @@
    ],
    "dial": "Blau",
    "iref": "220.10.41.21.03.001",
-   "irefs": "mittel"
+   "irefs": "mittel",
+   "lx": [
+    [
+     "antimagnetisch",
+     "2013: 15.000 Gauß und Master Chronometer"
+    ],
+    [
+     "master-chronometer",
+     "2013: 15.000 Gauß und Master Chronometer"
+    ]
+   ]
   },
   {
    "id": "constellation",
@@ -9308,7 +9380,13 @@
    ],
    "dial": "Schwarz",
    "iref": "220.10.40.20.01.001",
-   "irefs": "hoch"
+   "irefs": "hoch",
+   "lx": [
+    [
+     "antimagnetisch",
+     "Magnetismus und Weicheisenkäfig"
+    ]
+   ]
   },
   {
    "id": "black-bay",
@@ -9638,7 +9716,13 @@
    },
    "dial": "Schwarz",
    "iref": "7941A1A0RU",
-   "irefs": "hoch"
+   "irefs": "hoch",
+   "lx": [
+    [
+     "master-chronometer",
+     "Ref. 79220, MT5602 und Master Chronometer"
+    ]
+   ]
   },
   {
    "id": "tudor-submariner",
@@ -10014,7 +10098,13 @@
    ],
    "dial": "Schwarz",
    "iref": "25407N",
-   "irefs": "hoch"
+   "irefs": "hoch",
+   "lx": [
+    [
+     "heliumventil",
+     "Titan, Keramik und Heliumventil"
+    ]
+   ]
   },
   {
    "id": "santos",
@@ -11436,6 +11526,10 @@
     [
      "uhren-im-all",
      "AOPA und der Cosmonaute"
+    ],
+    [
+     "wettlauf-1969",
+     "Venus, Kaliber 11, Valjoux 7750 und B01"
     ]
    ],
    "dial": "Schwarz",
@@ -11723,6 +11817,10 @@
     [
      "spring-drive",
      "Gleitender Zeiger durch Spring Drive"
+    ],
+    [
+     "zaratsu",
+     "High-Intensity Titanium und Zaratsu"
     ]
    ],
    "dial": "Weiß",
@@ -11849,7 +11947,13 @@
    ],
    "dial": "Weiß",
    "iref": "SLGH005",
-   "irefs": "hoch"
+   "irefs": "hoch",
+   "lx": [
+    [
+     "hemmung",
+     "Kaliber 9SA5 mit neuer Hemmung"
+    ]
+   ]
   },
   {
    "id": "monaco",
@@ -12207,6 +12311,10 @@
     [
      "jack-heuer",
      "1963: Jack Heuers Fahrerchronograph"
+    ],
+    [
+     "wettlauf-1969",
+     "Von Kaliber 11 bis zur Glassbox"
     ]
    ],
    "dial": "Schwarz"
@@ -12851,7 +12959,13 @@
    ],
    "dial": "Schwarz",
    "iref": "116400GV-0001",
-   "irefs": "hoch"
+   "irefs": "hoch",
+   "lx": [
+    [
+     "antimagnetisch",
+     "Schutz vor 1.000 Gauß"
+    ]
+   ]
   },
   {
    "id": "oyster-perpetual",
@@ -13741,6 +13855,10 @@
     [
      "james-bond",
      "2014: Neuauflage und »Spectre«"
+    ],
+    [
+     "taucheruhr",
+     "1957: Die Taucheruhr der Trilogie"
     ]
    ],
    "dial": "Schwarz",
@@ -14189,6 +14307,10 @@
     [
      "genta",
      "1976: Gentas Ingenieur SL und Ref. 3508"
+    ],
+    [
+     "antimagnetisch",
+     "1955: Ref. 666 mit Weicheisenschutz"
     ]
    ],
    "dial": "Silber",
@@ -14578,7 +14700,13 @@
      ]
     ],
     "n": "A17375E71C1A1: Superocean Automatic 42, schwarz, Stahlband. Listenpreis laut Watches of Switzerland und The 1916 Company (USA)."
-   }
+   },
+   "lx": [
+    [
+     "taucheruhr",
+     "1957: Taucheruhr und »Slow Motion«"
+    ]
+   ]
   },
   {
    "id": "aquaracer",
@@ -15212,6 +15340,22 @@
     [
      "lange-fa",
      "1994: Reinhard Meis und die Wiedergründung"
+    ],
+    [
+     "unruh",
+     "Dreiviertelplatine und gravierter Unruhkloben"
+    ],
+    [
+     "mondphase",
+     "Mondphase, Zeitzone und Daymatic"
+    ],
+    [
+     "gmt",
+     "Mondphase, Zeitzone und Daymatic"
+    ],
+    [
+     "grossdatum",
+     "Großdatum nach der Semperoper-Uhr"
     ]
    ],
    "dial": "Silber",
@@ -15370,6 +15514,10 @@
     [
      "konstantkraft",
      "Konstantkraft für den Stundensprung"
+    ],
+    [
+     "minutenrepetition",
+     "Minutenrepetition 2015 und neues Werk 2022"
     ]
    ],
    "dial": "Anthrazit"
@@ -15525,7 +15673,25 @@
    ],
    "dial": "Schwarz",
    "iref": "405.035",
-   "irefs": "mittel"
+   "irefs": "mittel",
+   "lx": [
+    [
+     "ewiger-kalender",
+     "2006: Ewiger Kalender und Tourbillon"
+    ],
+    [
+     "tourbillon",
+     "2006: Ewiger Kalender und Tourbillon"
+    ],
+    [
+     "flyback",
+     "1999: Flyback und Großdatum"
+    ],
+    [
+     "grossdatum",
+     "1999: Flyback und Großdatum"
+    ]
+   ]
   },
   {
    "id": "luminor",
@@ -15679,7 +15845,13 @@
    ],
    "dial": "Schwarz",
    "iref": "PAM01312",
-   "irefs": "hoch"
+   "irefs": "hoch",
+   "lx": [
+    [
+     "leuchtmasse",
+     "Tritium-Leuchtmasse für die Marine"
+    ]
+   ]
   },
   {
    "id": "radiomir",
@@ -15834,7 +16006,13 @@
    ],
    "dial": "Schwarz",
    "iref": "PAM00753",
-   "irefs": "mittel"
+   "irefs": "mittel",
+   "lx": [
+    [
+     "leuchtmasse",
+     "Radium-Leuchtmasse als Namensgeber"
+    ]
+   ]
   },
   {
    "id": "skx007",
@@ -16363,6 +16541,10 @@
     [
      "quarzkrise",
      "Offene Patente und Quarzkrise"
+    ],
+    [
+     "solarwerk",
+     "2012: Astron GPS Solar"
     ]
    ],
    "dial": "Schwarz"
@@ -16957,7 +17139,13 @@
    ],
    "dial": "Blau",
    "iref": "03.9300.3620/51.I001",
-   "irefs": "hoch"
+   "irefs": "hoch",
+   "lx": [
+    [
+     "wettlauf-1969",
+     "2017: El Primero 21"
+    ]
+   ]
   },
   {
    "id": "overseas",
@@ -17158,6 +17346,10 @@
     [
      "stahlsportuhr",
      "Von der 222 zur Overseas 1996"
+    ],
+    [
+     "genfer-siegel",
+     "Werk mit Genfer Siegel"
     ]
    ],
    "dial": "Blau",
@@ -17320,6 +17512,12 @@
      "dial": "Creme",
      "vy": "1955"
     }
+   ],
+   "lx": [
+    [
+     "genfer-siegel",
+     "Komplikationen und Genfer Siegel"
+    ]
    ]
   },
   {
@@ -17448,7 +17646,13 @@
    ],
    "dial": "Dunkelblau",
    "iref": "1-90-02-46-32-61",
-   "irefs": "mittel"
+   "irefs": "mittel",
+   "lx": [
+    [
+     "grossdatum",
+     "Das Panoramadatum"
+    ]
+   ]
   },
   {
    "id": "tangente",
@@ -17582,7 +17786,13 @@
    ],
    "dial": "Weiß",
    "iref": "139",
-   "irefs": "mittel"
+   "irefs": "mittel",
+   "lx": [
+    [
+     "hemmung",
+     "Eigene Werke und Swing-Hemmung"
+    ]
+   ]
   },
   {
    "id": "legend-diver",
@@ -18133,7 +18343,13 @@
    ],
    "dial": "Schwarz",
    "iref": "H69439931",
-   "irefs": "hoch"
+   "irefs": "hoch",
+   "lx": [
+    [
+     "militaeruhren",
+     "Militäruhren der 1960er und 1970er"
+    ]
+   ]
   },
   {
    "id": "ventura",
@@ -18374,7 +18590,13 @@
    ],
    "dial": "Schwarz",
    "iref": "556.0104",
-   "irefs": "mittel"
+   "irefs": "mittel",
+   "lx": [
+    [
+     "fliegeruhr",
+     "Dreizeiger im Fliegeruhrstil"
+    ]
+   ]
   },
   {
    "id": "sinn-u1",
@@ -18905,6 +19127,10 @@
     [
      "breguet",
      "Breguets Gestaltung um 1800"
+    ],
+    [
+     "tourbillon",
+     "Vom Zweizeiger bis zum Tourbillon"
     ]
    ],
    "dial": "Dunkelblau, guillochiert",
@@ -19640,7 +19866,13 @@
    ],
    "dial": "Blau, Sonnenschliff",
    "iref": "01 400 7769 4135-07 8 22 09PEB",
-   "irefs": "mittel"
+   "irefs": "mittel",
+   "lx": [
+    [
+     "taucheruhr",
+     "2011: Moderne Taucheruhr"
+    ]
+   ]
   },
   {
    "id": "big-crown",
@@ -19753,7 +19985,13 @@
     "Typisch ist das Zeigerdatum: Ein zusätzlicher Zeiger mit roter Spitze zeigt auf den Kreis mit den Zahlen 1 bis 31 am Zifferblattrand. Zu erkennen sind außerdem die großen arabischen Ziffern, die Schwertzeiger mit Leuchtmasse, die geriffelte Lünette und der Schriftzug »BIG CROWN POINTER DATE« über der 6."
    ],
    "dial": "Creme",
-   "vy": "1938"
+   "vy": "1938",
+   "lx": [
+    [
+     "bronze",
+     "Fast unverändert, oft in Bronze"
+    ]
+   ]
   },
   {
    "id": "br-03",
@@ -20804,7 +21042,13 @@
    ],
    "dial": "Weiß",
    "iref": "127334",
-   "irefs": "mittel"
+   "irefs": "mittel",
+   "lx": [
+    [
+     "hemmung",
+     "Kaliber 7135 mit Dynapulse-Hemmung"
+    ]
+   ]
   },
   {
    "id": "turtle",
@@ -20954,7 +21198,13 @@
    "dial": "Schwarz",
    "iref": "SRPE93K1",
    "irefs": "mittel",
-   "vy": "1976"
+   "vy": "1976",
+   "lx": [
+    [
+     "taucheruhr",
+     "Preiswerte Taucheruhr in vielen Varianten"
+    ]
+   ]
   },
   {
    "id": "alpinist",
@@ -21254,7 +21504,13 @@
      ]
     ],
     "n": "SBGW231: Letzter Listenpreis USA (Watches of Switzerland/WatchCharts, April 2025, inzwischen eingestellt); Gebrauchtpreis: WatchCharts-Marktpreis Oktober 2026."
-   }
+   },
+   "lx": [
+    [
+     "zaratsu",
+     "Elegance-Kollektion mit Zaratsu-Schliff"
+    ]
+   ]
   },
   {
    "id": "spirit",
@@ -21531,7 +21787,21 @@
    ],
    "dial": "Blau",
    "iref": "T127.407.11.041.00",
-   "irefs": "hoch"
+   "irefs": "hoch",
+   "lx": [
+    [
+     "unruh",
+     "Powermatic 80 und Silizium-Spirale"
+    ],
+    [
+     "silizium",
+     "Powermatic 80 und Silizium-Spirale"
+    ],
+    [
+     "unruhspirale",
+     "Powermatic 80 und Silizium-Spirale"
+    ]
+   ]
   },
   {
    "id": "murph",
@@ -22287,7 +22557,13 @@
    ],
    "dial": "Grau",
    "iref": "102713",
-   "irefs": "mittel"
+   "irefs": "mittel",
+   "lx": [
+    [
+     "mikrorotor",
+     "2017: Kaliber BVL 138 mit Platin-Mikrorotor"
+    ]
+   ]
   },
   {
    "id": "captain-cook",
@@ -22934,7 +23210,13 @@
      ]
     ],
     "n": "IW356501: Portofino Automatic. Listenpreis und Gebrauchtspanne (3.500 bis 4.200 USD, Mittelwert) laut SwissWatchExpo."
-   }
+   },
+   "lx": [
+    [
+     "mondphase",
+     "1984: Taschenuhrwerk und Mondphase"
+    ]
+   ]
   },
   {
    "id": "cellini",
@@ -23254,7 +23536,13 @@
    "dial": "Silber",
    "iref": "17000",
    "irefs": "hoch",
-   "vy": "1977"
+   "vy": "1977",
+   "lx": [
+    [
+     "quarzkrise",
+     "1977: Rolex antwortet auf die Quarzkrise"
+    ]
+   ]
   },
   {
    "id": "yacht-master-ii",
@@ -23960,7 +24248,17 @@
      ]
     ],
     "n": "130.30.39.21.02.001: Silbernes Zifferblatt, eingestellt. Letzter Listenpreis laut Prestige Time und Exquisite Timepieces. Gebrauchtpreis: Händlerangebot (Topper Jewelers, Exemplar von 2024); The 1916 Company bot ein Exemplar von 2020 für 4.950 USD an."
-   }
+   },
+   "lx": [
+    [
+     "master-chronometer",
+     "2015: Erster Master Chronometer"
+    ],
+    [
+     "jahreskalender",
+     "Größen, Jahreskalender und Kaliber 8900"
+    ]
+   ]
   },
   {
    "id": "de-ville-tresor",
@@ -24087,7 +24385,13 @@
      ]
     ],
     "n": "435.13.40.21.02.001: Listenpreis (September 2026) und Marktpreis (November 2026) laut WatchCharts; in Europa 7.700 EUR bei Bucherer."
-   }
+   },
+   "lx": [
+    [
+     "master-chronometer",
+     "1949 bis 2019: Rückkehr mit Master-Chronometer-Kaliber 8910"
+    ]
+   ]
   },
   {
    "id": "golden-ellipse",
@@ -24898,7 +25202,13 @@
     "Typisch sind die schwarzen römischen Ziffern, die je nach Lage gestreckt und schräg verlaufen, sowie die gebläuten Zeiger. Unter 12 Uhr steht der Schriftzug »CARTIER«. Rechts sitzt eine perlierte Krone mit blauem Cabochon. Die Uhr trägt ein braunes Lederband mit Krokodilprägung."
    ],
    "dial": "Silber",
-   "vy": "1967"
+   "vy": "1967",
+   "lx": [
+    [
+     "rekord-auktionen",
+     "2026: Rekord bei Sotheby’s"
+    ]
+   ]
   },
   {
    "id": "baignoire",
@@ -25135,7 +25445,13 @@
    ],
    "dial": "Silber",
    "iref": "WSNM0004",
-   "irefs": "hoch"
+   "irefs": "hoch",
+   "lx": [
+    [
+     "tourbillon",
+     "Extraflach und mit Tourbillon"
+    ]
+   ]
   },
   {
    "id": "roadster",
@@ -27399,7 +27715,13 @@
    ],
    "dial": "Schwarz",
    "iref": "PAM00111",
-   "irefs": "mittel"
+   "irefs": "mittel",
+   "lx": [
+    [
+     "konzerne",
+     "Richemont und Einstiegsmodell"
+    ]
+   ]
   },
   {
    "id": "luminor-due",
@@ -27875,7 +28197,13 @@
    ],
    "dial": "Blau",
    "iref": "SPB101",
-   "irefs": "hoch"
+   "irefs": "hoch",
+   "lx": [
+    [
+     "taucheruhr",
+     "Alternative zu Schweizer Taucheruhren"
+    ]
+   ]
   },
   {
    "id": "seiko-6139",
@@ -27996,6 +28324,10 @@
     [
      "uhren-im-all",
      "1969: 6139, Skylab und »Bullhead«"
+    ],
+    [
+     "schaltrad",
+     "Schaltrad und vertikale Kupplung"
     ]
    ],
    "dial": "Gelb",
@@ -28262,7 +28594,13 @@
     "Typisch sind die ebenen polierten Flächen und scharfen Kanten an Lünette und Bandanstößen. Zu erkennen sind breite, facettierte Stabindizes mit Doppelindex bei 12 Uhr, Facettenzeiger für Stunden und Minuten und ein gebläuter Sekundenzeiger. Bei 3 Uhr liegt ein eingefasstes Datumsfenster, unter der 12 stehen das Logo »GS« und »Grand Seiko«."
    ],
    "dial": "Silber, Sonnenschliff",
-   "vy": "1967"
+   "vy": "1967",
+   "lx": [
+    [
+     "zaratsu",
+     "»Zaratsu«-Politur von Hand"
+    ]
+   ]
   },
   {
    "id": "gs-hi-beat",
@@ -28385,7 +28723,13 @@
    ],
    "dial": "Weiß",
    "iref": "SLGH005",
-   "irefs": "hoch"
+   "irefs": "hoch",
+   "lx": [
+    [
+     "schlagzahl",
+     "36.000 Halbschwingungen seit 1968"
+    ]
+   ]
   },
   {
    "id": "gs-spring-drive-chrono",
@@ -28483,7 +28827,13 @@
     "Die Abbildung zeigt einen Grand Seiko Spring Drive Chronograph mit Gehäuse und Gliederband in hellem Metall und weißem Zifferblatt mit reliefartiger Struktur. Das Gehäuse hat polierte Flächen und eine glatte Lünette.",
     "Zu erkennen sind drei Hilfszifferblätter, eine kleine Zusatzanzeige links unten, aufgesetzte facettierte Stabindizes und Zeiger sowie der gebläute zentrale Stoppsekundenzeiger. Bei etwa 4 Uhr sitzt ein Datumsfenster, unten steht »SPRING DRIVE«, oben das GS-Logo mit dem Schriftzug »Grand Seiko«. Rechts liegen die Krone zwischen zwei Drückern."
    ],
-   "dial": "Weiß"
+   "dial": "Weiß",
+   "lx": [
+    [
+     "spring-drive",
+     "Spring Drive und Tri-Synchro-Regler"
+    ]
+   ]
   },
   {
    "id": "mp-05-laferrari",
@@ -28818,7 +29168,13 @@
     "Die Abbildung zeigt eine Zenith Pilot Type 20 mit großem, gealtert wirkendem, mattgrauem Metallgehäuse und schwarzem Zifferblatt. Typisch ist die große Zwiebelkrone, die sich auch mit Handschuhen bedienen lässt.2430.4069/21.C900.",
     "Zu erkennen sind große arabische Ziffern mit cremefarbener Leuchtmasse, breite Zeiger mit gleicher Leuchtfüllung und kleine orange Punkte am Minutenring. Unter 12 Uhr stehen der Stern und der Schriftzug »ZENITH«, unten die Aufschrift »PILOT« und in Orange »TYPE 20«. Das Band ist braunes Leder mit Gebrauchsoptik und heller Naht."
    ],
-   "dial": "Schwarz"
+   "dial": "Schwarz",
+   "lx": [
+    [
+     "fliegeruhr",
+     "Große Fliegeruhr mit Geschichte"
+    ]
+   ]
   },
   {
    "id": "zenith-elite",
@@ -28913,7 +29269,13 @@
     "Die Abbildung zeigt eine Zenith Elite in einem flachen, runden Gehäuse aus hellem Metall mit schmaler Lünette und schwarzem Lederband mit Krokodilprägung. Das Zifferblatt ist silberfarben mit Sonnenschliff.",
     "Zu erkennen sind schlanke aufgesetzte Stabindizes, ein Doppelindex bei 12 Uhr und schlanke, spitz zulaufende Zeiger für Stunden und Minuten. Unter der 12 stehen der Zenith-Stern, der Schriftzug »Zenith« und »Elite«. Bei 6 Uhr liegt das Datumsfenster, darüber ein kleiner Stern. Ein Sekundenzeiger ist auf dem Bild nicht zu erkennen."
    ],
-   "dial": "Silber, Sonnenschliff"
+   "dial": "Silber, Sonnenschliff",
+   "lx": [
+    [
+     "mondphase",
+     "Datum, Mondphase, Gangreserve"
+    ]
+   ]
   },
   {
    "id": "fiftysix",
@@ -29157,7 +29519,13 @@
      ]
     ],
     "n": "47192/000R-9352: Traditionnelle Chronograph in Roségold, eingestellt. Einführungspreis 2009 in Frankreich laut My-Watchsite; Gebrauchtwert als Mitte zweier Händlerangebote (Shreve, Crump & Low 29.500 USD, The Watch Box 34.950 USD), keine Verkaufsstatistik."
-   }
+   },
+   "lx": [
+    [
+     "genfer-siegel",
+     "Genfer Siegel und Kaliber 4400"
+    ]
+   ]
   },
   {
    "id": "ludwig",
@@ -29656,7 +30024,13 @@
    ],
    "dial": "Blau, Sonnenschliff",
    "iref": "L3.781.4.96.6",
-   "irefs": "mittel"
+   "irefs": "mittel",
+   "lx": [
+    [
+     "taucheruhr",
+     "2007: Taucheruhr der Conquest-Familie"
+    ]
+   ]
   },
   {
    "id": "flagship-heritage",
@@ -29999,7 +30373,13 @@
    "dial": "Blau",
    "iref": "H35756140",
    "irefs": "mittel",
-   "vy": "1971"
+   "vy": "1971",
+   "lx": [
+    [
+     "wettlauf-1969",
+     "1971: Chrono-Matic Kaliber 11 im Kissengehäuse"
+    ]
+   ]
   },
   {
    "id": "sinn-104",
@@ -30128,7 +30508,13 @@
    ],
    "dial": "Schwarz",
    "iref": "104.010",
-   "irefs": "mittel"
+   "irefs": "mittel",
+   "lx": [
+    [
+     "fliegeruhr",
+     "Fliegeruhr mit Tag und Datum"
+    ]
+   ]
   },
   {
    "id": "sinn-ezm-3",
@@ -30595,6 +30981,10 @@
     [
      "funkuhr",
      "1990: Erste Funkarmbanduhr"
+    ],
+    [
+     "solarwerk",
+     "Solarversionen und Max-Bill-Mega-Solar"
     ]
    ],
    "dial": "Hell"
@@ -30698,7 +31088,13 @@
    "dial": "Digitalanzeige",
    "iref": "F-91W-1",
    "irefs": "hoch",
-   "vy": "1989"
+   "vy": "1989",
+   "lx": [
+    [
+     "kino-uhren",
+     "Anpassungen, Film und Mode"
+    ]
+   ]
   },
   {
    "id": "ga-2100",
@@ -30814,7 +31210,13 @@
    ],
    "dial": "Schwarz",
    "iref": "GA-2100-1A1",
-   "irefs": "hoch"
+   "irefs": "hoch",
+   "lx": [
+    [
+     "solarwerk",
+     "Farben, Solar und Bluetooth"
+    ]
+   ]
   },
   {
    "id": "sistem51",
@@ -31021,6 +31423,10 @@
     [
      "hayek",
      "1983: Swatch gegen die Quarzkrise"
+    ],
+    [
+     "quarzkrise",
+     "1983: Swatch gegen die Quarzkrise"
     ]
    ],
    "dial": "Weiß"
@@ -31153,7 +31559,13 @@
    ],
    "dial": "Blau",
    "iref": "T120.410.11.041.00",
-   "irefs": "mittel"
+   "irefs": "mittel",
+   "lx": [
+    [
+     "taucheruhr",
+     "1953: Von der Sportuhr zur Taucheruhr"
+    ]
+   ]
   },
   {
    "id": "le-locle",
@@ -31386,7 +31798,13 @@
     "Die Abbildung zeigt eine Tissot T-Touch mit Gehäuse aus hellem Metall, schwarzem Zifferblatt und schwarzem Kautschukband. Die Lünette trägt eine Kompassskala mit den Himmelsrichtungen N, E, S und W.",
     "Typisch sind die Funktionsbezeichnungen rund um das Zifferblatt, etwa »METEO«, »ALTIMETER«, »CHRONO«, »COMPASS«, »ALARM« und »TIMER«, die über das berührungsempfindliche Glas angewählt werden. Zu erkennen sind analoge Zeiger mit Leuchtfüllung, ein kleines LCD mit einer Höhenangabe in Metern und der Schriftzug »T-TOUCH« über dem Display. Rechts sitzen die Krone und zwei schwarze Drücker."
    ],
-   "dial": "Schwarz"
+   "dial": "Schwarz",
+   "lx": [
+    [
+     "solarwerk",
+     "Sensorfläche, Expert Solar und T-Touch Connect"
+    ]
+   ]
   },
   {
    "id": "divers-sixty-five",
@@ -31513,7 +31931,13 @@
    ],
    "dial": "Schwarz",
    "iref": "01 733 7707 4064-07 8 20 18",
-   "irefs": "mittel"
+   "irefs": "mittel",
+   "lx": [
+    [
+     "taucheruhr",
+     "2015: Jubiläum der Taucheruhr von 1965"
+    ]
+   ]
   },
   {
    "id": "propilot",
@@ -31631,7 +32055,13 @@
    ],
    "dial": "Schwarz",
    "iref": "01 751 7761 4164",
-   "irefs": "mittel"
+   "irefs": "mittel",
+   "lx": [
+    [
+     "fliegeruhr",
+     "Fliegeruhren seit den 1930er-Jahren"
+    ]
+   ]
   },
   {
    "id": "br-01",
@@ -32420,7 +32850,13 @@
     "Die Abbildung zeigt eine Bulgari Serpenti mit Gehäuse und Band aus Gold. Das tropfenförmige Gehäuse ist mit Diamanten eingefasst, das Zifferblatt ist schwarz.",
     "Typisch ist das in Tubogas-Technik gefertigte Band, das sich spiralförmig um das Handgelenk windet. Zu erkennen sind außerdem römische Ziffern bei 12 und 6 Uhr, goldfarbene Strichindizes, schlanke goldfarbene Zeiger und ein feiner Sekundenzeiger. Unter der 12 steht der Schriftzug »Bvlgari«, die Krone trägt einen rötlichen Cabochon. Die Diamanten auf der Lünette folgen der Tropfenform."
    ],
-   "dial": "Schwarz"
+   "dial": "Schwarz",
+   "lx": [
+    [
+     "konzerne",
+     "LVMH und Preisspanne"
+    ]
+   ]
   },
   {
    "id": "rado-diastar",
@@ -33673,7 +34109,13 @@
    ],
    "dial": "Blau",
    "iref": "G0A41001",
-   "irefs": "mittel"
+   "irefs": "mittel",
+   "lx": [
+    [
+     "konzerne",
+     "1988: Teil von Richemont"
+    ]
+   ]
   },
   {
    "id": "un-marine-chronometer",
@@ -33914,7 +34356,13 @@
    ],
    "dial": "Dunkelblau",
    "iref": "2303-270.1/03",
-   "irefs": "mittel"
+   "irefs": "mittel",
+   "lx": [
+    [
+     "hemmung",
+     "Probleme mit der ersten Hemmung"
+    ]
+   ]
   },
   {
    "id": "sea-wolf",
@@ -36227,6 +36675,16 @@
      "COMEX: Ref. 5514",
      "Auf Basis der 5513 für die Taucherfirma COMEX gebaut, mit Heliumventil und COMEX-Logo; nicht frei verkauft und heute sehr selten."
     ]
+   ],
+   "lx": [
+    [
+     "vintage-begriffe",
+     "1962–1967: Gilt-Zifferblätter"
+    ],
+    [
+     "james-bond",
+     "1973: James Bond"
+    ]
    ]
   },
   {
@@ -36347,6 +36805,12 @@
      "m": "monaco",
      "c": "Im selben Jahr wie die 1680 kam die Heuer Monaco mit eckigem Gehäuse und einem der ersten Automatik-Chronographen."
     }
+   ],
+   "lx": [
+    [
+     "vintage-begriffe",
+     "Echtheit: Redials und Serviceteile"
+    ]
    ]
   },
   {
@@ -36475,6 +36939,12 @@
      "m": "fifty-fathoms",
      "c": "Blancpain belebte die Fifty Fathoms mit Saphirlünette und fünf Tagen Gangreserve neu – die andere Taucheruhr von 1953."
     }
+   ],
+   "lx": [
+    [
+     "taucheruhr",
+     "Echtheit: die meistkopierte Taucheruhr"
+    ]
    ]
   },
   {
@@ -36715,6 +37185,12 @@
     [
      "Gelbgold",
      "Die 6239 gab es auch in Gelbgold, in deutlich kleineren Stückzahlen."
+    ]
+   ],
+   "lx": [
+    [
+     "paul-newman-daytona",
+     "Das »Paul Newman«-Zifferblatt"
     ]
    ]
   },
@@ -37078,6 +37554,16 @@
      "m": "speedmaster",
      "c": "Die Omega Speedmaster begleitete in denselben Jahren die Astronauten ins All."
     }
+   ],
+   "lx": [
+    [
+     "gmt",
+     "Eine Uhr für zwei Zeitzonen"
+    ],
+    [
+     "vintage-begriffe",
+     "Gilt-Zifferblätter: »Swiss« und »Swiss T < 25«"
+    ]
    ]
   },
   {
@@ -37324,6 +37810,12 @@
      "m": "golden-ellipse",
      "c": "1968 brachte Patek Philippe die Golden Ellipse, eine flache Dresswatch nach dem Goldenen Schnitt."
     }
+   ],
+   "lx": [
+    [
+     "vintage-begriffe",
+     "Echtheit, Redials und Servicezustand"
+    ]
    ]
   },
   {
@@ -37660,6 +38152,16 @@
      "m": "golden-ellipse",
      "c": "Die Golden Ellipse von 1968 war Patek Philippes elegante Antwort auf die Mode der flachen Golduhren."
     }
+   ],
+   "lx": [
+    [
+     "vintage-begriffe",
+     "Echtheit, Redials und Zustand"
+    ],
+    [
+     "praesidenten-uhren",
+     "Das President-Band"
+    ]
    ]
   },
   {
@@ -37773,6 +38275,12 @@
      "m": "classique",
      "c": "Breguets Classique steht für die elegante Golduhr mit Guilloché-Zifferblatt."
     }
+   ],
+   "lx": [
+    [
+     "praesidenten-uhren",
+     "Das President-Band"
+    ]
    ]
   },
   {
@@ -37880,6 +38388,12 @@
      "Gilt und matt",
      "Frühe 1016 mit glänzenden »Gilt«-Zifferblättern und goldfarbener Schrift, ab Mitte der 1960er-Jahre matte Zifferblätter mit weißer Schrift."
     ]
+   ],
+   "lx": [
+    [
+     "vintage-begriffe",
+     "Gilt-Zifferblätter: Kapitelring, Ausrufezeichen, Unterstrich"
+    ]
    ]
   },
   {
@@ -37983,6 +38497,12 @@
      "m": "ranger",
      "c": "Tudors Ranger nimmt bewusst die Expeditionsgeschichte des Explorer auf."
     }
+   ],
+   "lx": [
+    [
+     "leuchtmasse",
+     "Zifferblatt und Leuchtmasse"
+    ]
    ]
   },
   {
@@ -38186,6 +38706,12 @@
     [
      "Schwarzes Zifferblatt",
      "Die zurückhaltendere Ausführung."
+    ]
+   ],
+   "lx": [
+    [
+     "leuchtmasse",
+     "Tritium, »Swiss only« und Luminova"
     ]
    ]
   },
@@ -38503,6 +39029,12 @@
      "m": "seamaster-300m",
      "c": "Die Seamaster Diver 300M hat ihr Heliumventil sichtbar bei 10 Uhr."
     }
+   ],
+   "lx": [
+    [
+     "heliumventil",
+     "Heliumventil und 1220 Meter"
+    ]
    ]
   },
   {
@@ -38825,6 +39357,16 @@
      "m": "khaki-field",
      "c": "Hamiltons Khaki-Uhren stehen für die günstige Flieger- und Felduhr mit langer Militärgeschichte."
     }
+   ],
+   "lx": [
+    [
+     "leuchtmasse",
+     "Zifferblatt und Leuchtmasse"
+    ],
+    [
+     "fliegeruhr",
+     "Aus der schlichten Uhr wird eine Fliegeruhr"
+    ]
    ]
   },
   {
@@ -39283,6 +39825,12 @@
      "m": "overseas",
      "c": "Vacheron Constantins Overseas gibt es auch als Dualtime und mit ewigem Kalender."
     }
+   ],
+   "lx": [
+    [
+     "gmt",
+     "Ablesen: Zeitzone, Monat, Datum"
+    ]
    ]
   },
   {
@@ -39400,6 +39948,12 @@
      "m": "seamaster-300m",
      "c": "Die Seamaster Diver 300M ist der klassische Sporttaucher mit Heliumventil."
     }
+   ],
+   "lx": [
+    [
+     "tiefsee-rekorde",
+     "1960: Die Deep Sea Special"
+    ]
    ]
   },
   {
@@ -39838,6 +40392,12 @@
      "m": "nautilus",
      "c": "Patek Philippes Nautilus von 1976 war die zweite große Stahluhr mit integriertem Band dieser Jahre."
     }
+   ],
+   "lx": [
+    [
+     "quarzkrise",
+     "1970: Beta 21 und die Quarzkrise"
+    ]
    ]
   },
   {
@@ -40055,6 +40615,12 @@
      "m": "laureato",
      "c": "Girard-Perregaux' Laureato von 1975 gehört ebenfalls zu den frühen Luxusuhren mit integriertem Band."
     }
+   ],
+   "lx": [
+    [
+     "leuchtmasse",
+     "Zifferblatt und Leuchtmasse"
+    ]
    ]
   },
   {
@@ -40562,6 +41128,12 @@
      "m": "master-control",
      "c": "Jaeger-LeCoultres Master Control bietet Kalenderkomplikationen in einer ähnlich klassischen Gestaltung."
     }
+   ],
+   "lx": [
+    [
+     "jahreskalender",
+     "Der erste Jahreskalender 1996"
+    ]
    ]
   },
   {
@@ -41051,6 +41623,16 @@
      "m": "pilot-type-20",
      "c": "Zeniths Pilot Type 20 griff in den 2010er-Jahren ebenfalls die Gestaltung historischer Fliegeruhren auf."
     }
+   ],
+   "lx": [
+    [
+     "gmt",
+     "Zwei Zeitzonen mit einer Hand"
+    ],
+    [
+     "fliegeruhr",
+     "Eine Fliegeruhr von Patek"
+    ]
    ]
   },
   {
@@ -41544,6 +42126,12 @@
      "m": "sky-dweller",
      "c": "Die Rolex Sky-Dweller richtet sich mit zweiter Zeitzone ebenfalls an Vielreisende im Luxussegment."
     }
+   ],
+   "lx": [
+    [
+     "weltzeit",
+     "Das Weltzeitsystem"
+    ]
    ]
   },
   {
@@ -41965,6 +42553,16 @@
      "m": "chronomaster",
      "c": "Zenith erneuerte 2021 mit der Chronomaster Sport ebenfalls seinen sportlichen Chronographen."
     }
+   ],
+   "lx": [
+    [
+     "schaltrad",
+     "Schaltrad, vertikale Kupplung und Flyback"
+    ],
+    [
+     "flyback",
+     "Schaltrad, vertikale Kupplung und Flyback"
+    ]
    ]
   },
   {
@@ -42179,6 +42777,16 @@
      "m": "laureato",
      "c": "Die Laureato von Girard-Perregaux war 1975 eine weitere frühe Antwort auf die Royal Oak."
     }
+   ],
+   "lx": [
+    [
+     "quarzkrise",
+     "1970: Gentas Entwurf in der Quarzkrise"
+    ],
+    [
+     "genta",
+     "1970: Gentas Entwurf in der Quarzkrise"
+    ]
    ]
   },
   {
@@ -42264,6 +42872,12 @@
      "m": "gp-three-bridges",
      "c": "Girard-Perregaux zeigt beim Tourbillon mit drei Brücken, wie Brücken selbst zum Gestaltungselement werden."
     }
+   ],
+   "lx": [
+    [
+     "tourbillon",
+     "2018: das erste fliegende Tourbillon"
+    ]
    ]
   },
   {
@@ -42482,6 +43096,12 @@
      "m": "alpine-eagle",
      "c": "Chopards Alpine Eagle von 2019 zielt auf dieselben Käufer einer eleganten Stahluhr für jeden Tag."
     }
+   ],
+   "lx": [
+    [
+     "antimagnetisch",
+     "Magnetfeld-Premiere 2013"
+    ]
    ]
   },
   {
@@ -42583,6 +43203,12 @@
      "m": "saxonia",
      "c": "Die A. Lange & Söhne Saxonia steht für schlichte Eleganz mit hochwertigem Werk."
     }
+   ],
+   "lx": [
+    [
+     "master-chronometer",
+     "Der erste Master Chronometer mit Handaufzug (2019)"
+    ]
    ]
   },
   {
@@ -42793,6 +43419,16 @@
      "m": "master-control",
      "c": "Jaeger-LeCoultres Master Control ist eine klassische Dreizeigeruhr für denselben Käuferkreis."
     }
+   ],
+   "lx": [
+    [
+     "master-chronometer",
+     "Was »Master Chronometer« bedeutet"
+    ],
+    [
+     "jahreskalender",
+     "Größen, Metalle und Jahreskalender"
+    ]
    ]
   },
   {
@@ -42901,6 +43537,20 @@
      "m": "pelagos",
      "c": "Tudors Pelagos ist eine moderne Profi-Taucheruhr mit Heliumventil aus denselben Jahren."
     }
+   ],
+   "lx": [
+    [
+     "heliumventil",
+     "Gehäuse, Lünette und Heliumventil"
+    ],
+    [
+     "master-chronometer",
+     "Master Chronometer"
+    ],
+    [
+     "james-bond",
+     "2006: James Bond"
+    ]
    ]
   },
   {
@@ -43014,6 +43664,12 @@
      "m": "sub-300",
      "c": "Die Doxa SUB 300 stammt wie die Ploprof aus der großen Zeit der Berufstaucheruhren um 1970 und wurde ebenfalls neu aufgelegt."
     }
+   ],
+   "lx": [
+    [
+     "master-chronometer",
+     "Master Chronometer und spätere Ausführungen"
+    ]
    ]
   },
   {
@@ -43337,6 +43993,16 @@
      "m": "fifty-fathoms",
      "c": "Blancpains Fifty Fathoms gehört wie die Seamaster zu den traditionsreichsten Taucheruhren der Schweiz."
     }
+   ],
+   "lx": [
+    [
+     "heliumventil",
+     "Lünette und Heliumventil"
+    ],
+    [
+     "james-bond",
+     "1993: Die erste Diver 300M und »GoldenEye«"
+    ]
    ]
   },
   {
@@ -43437,6 +44103,12 @@
      "m": "carrera",
      "c": "Auch die TAG Heuer Carrera wurde in den 2010er-Jahren mit Anklängen an die Originale der 1960er-Jahre neu aufgelegt."
     }
+   ],
+   "lx": [
+    [
+     "leuchtmasse",
+     "2015: Broad Arrow und Vintage-Leuchtmasse"
+    ]
    ]
   },
   {
@@ -43541,6 +44213,12 @@
      "m": "royal-oak-offshore",
      "c": "Die Royal Oak Offshore gab es in den 2010er-Jahren in schwarzer Keramik – ein großer, dunkler Sportchronograph wie die Dark Side."
     }
+   ],
+   "lx": [
+    [
+     "master-chronometer",
+     "Master Chronometer und neue Generation"
+    ]
    ]
   },
   {
@@ -43658,6 +44336,12 @@
      "m": "carrera",
      "c": "Die TAG Heuer Carrera steht wie die Speedmaster für den klassischen Rennsport-Chronographen der 1960er-Jahre."
     }
+   ],
+   "lx": [
+    [
+     "master-chronometer",
+     "Master Chronometer und METAS"
+    ]
    ]
   },
   {
@@ -44160,6 +44844,12 @@
      "m": "seamaster-300",
      "c": "Omegas Seamaster 300 greift wie die Fifty-Eight eine Taucheruhr der späten 1950er-Jahre auf."
     }
+   ],
+   "lx": [
+    [
+     "taucheruhr",
+     "Vorreiterin der kleinen Taucheruhren"
+    ]
    ]
   },
   {
@@ -45312,6 +46002,16 @@
      "m": "aquis",
      "c": "Die Oris Aquis kam 2011 heraus und spricht ebenfalls Käufer einer robusten Alltagstaucheruhr an."
     }
+   ],
+   "lx": [
+    [
+     "taucheruhr",
+     "Die Taucheruhr von Citizen"
+    ],
+    [
+     "solarwerk",
+     "Eco-Drive"
+    ]
    ]
   },
   {
@@ -45859,6 +46559,12 @@
      "m": "overseas",
      "c": "Die Vacheron Constantin Overseas erschien 2016 in neuer Generation und gehört zu den edlen Alltagsuhren dieser Zeit."
     }
+   ],
+   "lx": [
+    [
+     "spring-drive",
+     "Spring Drive"
+    ]
    ]
   },
   {
@@ -46136,6 +46842,12 @@
      "m": "hydroconquest",
      "c": "Die Longines HydroConquest ist eine Taucheruhr in ähnlicher Preisklasse."
     }
+   ],
+   "lx": [
+    [
+     "taucheruhr",
+     "Die Taucheruhr von Oris"
+    ]
    ]
   },
   {
@@ -46236,6 +46948,12 @@
      "m": "divers-sixty-five",
      "c": "Die Oris Divers Sixty-Five ist eine weitere Neuauflage im Stil der 1960er-Jahre."
     }
+   ],
+   "lx": [
+    [
+     "taucheruhr",
+     "Eine Taucheruhr von 1962"
+    ]
    ]
   },
   {
@@ -46327,6 +47045,12 @@
      "m": "legend-diver",
      "c": "Die Longines Legend Diver greift eine Taucheruhr der 1960er-Jahre auf."
     }
+   ],
+   "lx": [
+    [
+     "taucheruhr",
+     "Eine Retro-Taucheruhr für jeden Tag"
+    ]
    ]
   },
   {
@@ -47052,6 +47776,12 @@
      "m": "sinn-556",
      "c": "Die Sinn 556 ist eine ähnlich schlichte Automatikuhr mit schwarzem Zifferblatt."
     }
+   ],
+   "lx": [
+    [
+     "kino-uhren",
+     "Aus dem Film in den Handel"
+    ]
    ]
   },
   {
@@ -47507,6 +48237,12 @@
      "m": "promaster-diver",
      "c": "Die Citizen Promaster Diver ist eine robuste, preiswerte Taucheruhr derselben Zeit."
     }
+   ],
+   "lx": [
+    [
+     "taucheruhr",
+     "Ein alter Name für Taucheruhren"
+    ]
    ]
   },
   {
@@ -47676,6 +48412,12 @@
      "m": "crash",
      "c": "Die Cartier Crash ist wie die Ventura eine Uhr, die vor allem durch ihre ungewöhnliche Form berühmt wurde."
     }
+   ],
+   "lx": [
+    [
+     "kino-uhren",
+     "Eine Uhr mit Filmgeschichte"
+    ]
    ]
   },
   {
@@ -47764,6 +48506,12 @@
      "m": "khaki-field",
      "c": "Die Hamilton Khaki Field Mechanical ist eine ebenso schnörkellose Uhr mit militärischen Wurzeln."
     }
+   ],
+   "lx": [
+    [
+     "fliegeruhr",
+     "Erbe der B-Uhr"
+    ]
    ]
   },
   {
@@ -48111,6 +48859,12 @@
      "m": "khaki-field",
      "c": "Die Hamilton Khaki Field Mechanical ist eine ebenso nüchterne Werkzeuguhr mit großen Ziffern."
     }
+   ],
+   "lx": [
+    [
+     "fliegeruhr",
+     "Fliegeruhr aus Frankfurt"
+    ]
    ]
   },
   {
@@ -48281,6 +49035,12 @@
      "m": "laco-aachen",
      "c": "Die Laco Aachen ist eine andere deutsche Uhr mit Fliegerwurzeln in ähnlicher Größe."
     }
+   ],
+   "lx": [
+    [
+     "fliegeruhr",
+     "Aus der Fliegeruhr abgeleitet"
+    ]
    ]
   },
   {
@@ -48980,6 +49740,16 @@
      "m": "saxonia",
      "c": "Die Lange Saxonia ist das sächsische Gegenstück mit kleiner Sekunde."
     }
+   ],
+   "lx": [
+    [
+     "guilloche",
+     "Email und Guilloché"
+    ],
+    [
+     "emaille",
+     "Email und Guilloché"
+    ]
    ]
   },
   {
@@ -49460,6 +50230,12 @@
      "m": "datograph",
      "c": "Die Lange Datograph kombiniert Großdatum und feine Glashütter Werkveredelung."
     }
+   ],
+   "lx": [
+    [
+     "grossdatum",
+     "Das Panoramadatum"
+    ]
    ]
   },
   {
@@ -49750,6 +50526,12 @@
      "m": "traditionnelle",
      "c": "Vacheron Constantins Traditionnelle gibt es ebenfalls mit Mondphase in Gold."
     }
+   ],
+   "lx": [
+    [
+     "mondphase",
+     "Eine Mondphase für die Lange 1"
+    ]
    ]
   },
   {
@@ -51218,6 +52000,12 @@
      "m": "top-time",
      "c": "Breitlings Top Time kehrte fast gleichzeitig als Neuauflage eines Chronographen der 1960er-Jahre zurück."
     }
+   ],
+   "lx": [
+    [
+     "wettlauf-1969",
+     "El Primero 3600"
+    ]
    ]
   },
   {
@@ -51847,6 +52635,12 @@
      "m": "pelagos",
      "c": "Tudors Pelagos ist die professionellere Taucheruhr derselben Jahre."
     }
+   ],
+   "lx": [
+    [
+     "taucheruhr",
+     "Taucheruhr der Conquest-Familie"
+    ]
    ]
   },
   {
@@ -52914,6 +53708,12 @@
      "m": "planet-ocean",
      "c": "Omegas Planet Ocean ist eine weitere kräftige Taucheruhr mit großer Wasserdichtigkeit."
     }
+   ],
+   "lx": [
+    [
+     "taucheruhr",
+     "Eine Taucheruhr für 2.000 Meter"
+    ]
    ]
   },
   {
@@ -53088,6 +53888,12 @@
      "m": "laco-aachen",
      "c": "Die Laco Flieger Aachen folgt wie die Big Pilot dem Vorbild der Beobachtungsuhren der 1940er-Jahre."
     }
+   ],
+   "lx": [
+    [
+     "fliegeruhr",
+     "Die große Fliegeruhr, kleiner gemacht"
+    ]
    ]
   },
   {
@@ -53451,6 +54257,16 @@
      "m": "laureato",
      "c": "Die Girard-Perregaux Laureato greift wie die Ingenieur eine integrierte Sportuhr der 1970er-Jahre wieder auf."
     }
+   ],
+   "lx": [
+    [
+     "antimagnetisch",
+     "Werk und Magnetfeldschutz"
+    ],
+    [
+     "genta",
+     "Gentas Ingenieur, neu gedacht"
+    ]
    ]
   },
   {
@@ -53973,6 +54789,12 @@
      "m": "glashuette-pano",
      "c": "Die PanoMaticLunar von Glashütte Original verbindet ebenfalls Mondphase und Datum in einem eleganten Gehäuse."
     }
+   ],
+   "lx": [
+    [
+     "mondphase",
+     "Mondphase und Datum"
+    ]
    ]
   },
   {
@@ -54148,6 +54970,12 @@
      "m": "piaget-polo",
      "c": "Die Piaget Polo steht wie die Pasha für die glänzende Luxusuhr der 1980er-Jahre."
     }
+   ],
+   "lx": [
+    [
+     "genta",
+     "Gentas runde Cartier"
+    ]
    ]
   },
   {
@@ -54398,6 +55226,12 @@
      "m": "datograph",
      "c": "Der Datograph von A. Lange & Söhne gibt es ebenfalls mit ewigem Kalender und steht für große Komplikationen deutscher Herkunft."
     }
+   ],
+   "lx": [
+    [
+     "klaus",
+     "Kurt Klaus’ Kalender"
+    ]
    ]
   },
   {
@@ -55278,6 +56112,12 @@
      "m": "perpetual-1908",
      "c": "Die Rolex Perpetual 1908 von 2023 ist eine weitere klassische Uhr zum Anzug aus diesen Jahren."
     }
+   ],
+   "lx": [
+    [
+     "solarwerk",
+     "Quarz, Solar oder Automatik"
+    ]
    ]
   },
   {
@@ -55629,7 +56469,13 @@
       "Leuchtmasse: der Wechsel bei Rolex"
      ]
     ]
-   }
+   },
+   "lx": [
+    [
+     "leuchtmasse",
+     "Tritium, »Tritinova« und Luminova"
+    ]
+   ]
   },
   {
    "id": "submariner-6204",
@@ -55862,6 +56708,16 @@
      "m": "explorer",
      "c": "Der Explorer teilte mit der frühen Submariner Gehäuse- und Werktechnik."
     }
+   ],
+   "lx": [
+    [
+     "vintage-begriffe",
+     "Gilt-Zifferblätter: Zwei-Zeiler und Vier-Zeiler"
+    ],
+    [
+     "james-bond",
+     "1962: Am Handgelenk von James Bond"
+    ]
    ]
   },
   {
@@ -55991,6 +56847,16 @@
      "m": "submariner",
      "c": "Die Submariner 16610 war die Schwester mit Taucherlünette und demselben Gehäusestil."
     }
+   ],
+   "lx": [
+    [
+     "gmt",
+     "Zwei Zeitzonen, drei Lünetten"
+    ],
+    [
+     "leuchtmasse",
+     "Zifferblätter: von Tritium zu Luminova"
+    ]
    ]
   },
   {
@@ -56108,6 +56974,16 @@
      "m": "seamaster-300",
      "c": "Omegas Seamaster 300 von 1957 war die Werkzeuguhr fürs Wasser aus derselben Zeit."
     }
+   ],
+   "lx": [
+    [
+     "vintage-begriffe",
+     "Das Gilt-Zifferblatt"
+    ],
+    [
+     "james-bond",
+     "Bond, Pan Am und Bedeutung heute"
+    ]
    ]
   },
   {
@@ -56478,6 +57354,12 @@
      "m": "navitimer",
      "c": "Breitlings Navitimer blieb die andere große Pilotenuhr dieser Zeit."
     }
+   ],
+   "lx": [
+    [
+     "leuchtmasse",
+     "Zifferblatt und Leuchtmasse"
+    ]
    ]
   },
   {
@@ -56917,6 +57799,12 @@
      "m": "seamaster-300m",
      "c": "Omegas Seamaster Diver 300M war in den 1990er-Jahren die große Sportuhr-Konkurrenz."
     }
+   ],
+   "lx": [
+    [
+     "leuchtmasse",
+     "Zifferblätter: Tritium, »Swiss« und Luminova"
+    ]
    ]
   }
  ]
