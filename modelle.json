@@ -5942,7 +5942,7 @@
     ],
     [
      "Wasserdicht",
-     "120 m"
+     "30 m"
     ],
     [
      "Zifferblatt",
@@ -6683,7 +6683,7 @@
     ],
     [
      "Wasserdicht",
-     "120 m"
+     "30 m"
     ],
     [
      "Zifferblatt",
@@ -23243,14 +23243,15 @@
    "b": [
     "Die Yacht-Master II ist die technisch aufwendigste Sportuhr, die Rolex je serienmäßig verkauft hat. Sie erschien 2007 als Regattauhr: Wer ein Segelrennen startet, muss die Zeit bis zum Startschuss exakt zählen, und das Zeitfenster dafür ist festgelegt. Die Uhr liefert dafür einen programmierbaren Countdown, der sich zwischen einer und zehn Minuten einstellen lässt.",
     "Die Einstellung läuft über die Ringcommand-Lünette, die sich mit der Krone verbindet. Dreht man die Lünette im Uhrzeigersinn, programmiert man den Countdown, danach startet man den Chronographen. Im Werk sitzt eine mechanische Speichereinrichtung, die den Countdown mit dem laufenden Chronographen synchronisiert, ohne dass man ihn anhalten muss. Das Kaliber 4161 arbeitet mit einem Flyback-Chronographen.",
-    "Das Gehäuse ist mit 44 Millimetern groß, die Lünette trägt blaue Keramik. Gebaut wurde die Uhr in Edelstahl, in Kombination mit Everose-Gold und mit Gelbgold. Dazu kommen Varianten mit Platin. Die Bedienung gilt als gewöhnungsbedürftig, ohne Anleitung kommt man meist nicht weit.",
-    "Im Alltag ist die Yacht-Master II eine Nischenuhr. Sie ist deutlich seltener als Daytona oder GMT und wird am Zweitmarkt weniger gehandelt. Für Segler bleibt sie ein ernsthaftes Werkzeug, für Sammler ein Beispiel dafür, was Rolex technisch kann."
+    "Das Gehäuse ist mit 44 Millimetern groß, die Lünette trägt blaue Keramik. Gebaut wurde die Uhr in Edelstahl, in Kombination mit Everose-Gold und mit Gelbgold. Die Bedienung gilt als gewöhnungsbedürftig, ohne Anleitung kommt man meist nicht weit.",
+    "Im Alltag ist die Yacht-Master II eine Nischenuhr. Sie ist deutlich seltener als Daytona oder GMT und wird am Zweitmarkt weniger gehandelt. Für Segler bleibt sie ein ernsthaftes Werkzeug, für Sammler ein Beispiel dafür, was Rolex technisch kann.",
+    "2024 nahm Rolex die Yacht-Master II aus dem Programm. 2026 kehrte sie in neuer Generation zurück: die Ref. 126680 in Oystersteel und 126688 in Gelbgold, mit dem Kaliber 4162, einem mattweißen Zifferblatt und einer einfacher ablesbaren Countdown-Anzeige."
    ],
    "cur": "Yacht-Master II (Ref. 116680)",
    "f": [
     [
      "Gehäuse",
-     "44 mm, Edelstahl, Gold oder Platin"
+     "44 mm, Edelstahl, Rolesor oder Gold"
     ],
     [
      "Edelmetall",
@@ -23272,24 +23273,31 @@
    "refs": [
     [
      "116680",
-     "2013–heute",
+     "2013–2024",
      "44 mm",
      "4161",
      "Stahl, blaue Keramiklünette"
     ],
     [
      "116681",
-     "2012–heute",
+     "2011–2024",
      "44 mm",
      "4161",
      "Stahl-Everose"
     ],
     [
      "116688",
-     "2007–heute",
+     "2007–2024",
      "44 mm",
      "4160 / 4161 (ab 2013)",
      "Gelbgold"
+    ],
+    [
+     "126680 / 126688",
+     "seit 2026",
+     "44 mm",
+     "4162",
+     "Neue Generation, Stahl bzw. Gelbgold"
     ]
    ],
    "r": [
@@ -23336,8 +23344,12 @@
      "Varianten mit Everose-Gold und Gelbgold"
     ],
     [
-     "2020er",
-     "Uhr bleibt eine Nischenuhr im Programm"
+     "2024",
+     "Yacht-Master II wird eingestellt"
+    ],
+    [
+     "2026",
+     "Neue Generation 126680/126688 mit Kaliber 4162"
     ]
    ],
    "w": "Eine Rolex für Regatten: mit mechanisch programmierbarem Countdown für die Startsequenz.",
@@ -23366,7 +23378,8 @@
     "2007: Countdown für Regatten",
     "Ringcommand-Lünette und Kaliber 4161",
     "44 Millimeter und blaue Keramik",
-    "Nischenuhr für Segler und Sammler"
+    "Nischenuhr für Segler und Sammler",
+    "2026: Neue Generation"
    ],
    "bd": [
     "Die Abbildung zeigt die Rolex Yacht-Master II Referenz 116680 mit 44 Millimetern in Edelstahl, mit blauer Keramiklünette, weißem Zifferblatt und Oyster-Band.",
@@ -39018,7 +39031,7 @@
    ],
    "var": null,
    "t": "Rolex Oyster Perpetual 41 Ref. 124300",
-   "bau": "seit 2020",
+   "bau": "2020–2025",
    "cap": "mit türkisfarbenem Zifferblatt",
    "s": "Die Grundform der Rolex: Oyster-Gehäuse, Automatikwerk, kein Datum – seit 2020 mit 41 Millimetern und Zifferblättern in kräftigen Farben.",
    "bh": [
@@ -39086,7 +39099,7 @@
    "f": [
     [
      "Bauzeit",
-     "seit 2020"
+     "2020–2025"
     ],
     [
      "Gehäuse",
@@ -39810,7 +39823,7 @@
    ],
    "var": null,
    "t": "Rolex Yacht-Master II Ref. 116680",
-   "bau": "seit 2013",
+   "bau": "2013–2024",
    "cap": "in Oystersteel mit blauer Keramiklünette",
    "s": "Die Regattauhr von Rolex: ein programmierbarer Countdown von einer bis zehn Minuten, eingestellt über die drehbare Ring-Command-Lünette.",
    "bh": [
@@ -39870,7 +39883,7 @@
    "f": [
     [
      "Bauzeit",
-     "seit 2013 (Modell seit 2007)"
+     "2013–2024 (Modell seit 2007)"
     ],
     [
      "Gehäuse",

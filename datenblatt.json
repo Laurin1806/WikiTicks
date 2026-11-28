@@ -7791,10 +7791,10 @@
    "gangreserve": "35–45 Stunden",
    "steine": "30",
    "spirale": "Spiromax (Silinvar)",
-   "genauigkeit": "−3/+2 s/Tag (Patek Philippe Siegel)",
+   "genauigkeit": "−1/+2 s/Tag (Patek Philippe Siegel)",
    "funktionen": "Stunden, Minuten, Sekunden, Datum",
    "krone": "verschraubt",
-   "wasserdicht": "120 m",
+   "wasserdicht": "30 m",
    "band": "integriertes Gliederband, 18 Karat Weißgold",
    "schliesse": "Nautilus-Faltschließe",
    "zifferblatt_optionen": "Blau, schwarz verlaufend, horizontal gerillt",
@@ -7864,7 +7864,7 @@
    "spirale": "Spiromax (Silinvar)",
    "zertifizierung": "Patek Philippe Siegel",
    "funktionen": "Stunden, Minuten, Sekunden, Datum, zweite Zeitzone (Travel Time) mit Tag-Nacht-Anzeigen, Korrekturdrücker",
-   "wasserdicht": "60 m",
+   "wasserdicht": "30 m",
    "band": "Kalbslederband",
    "zifferblatt_optionen": "Blau"
   },
@@ -7960,7 +7960,7 @@
    "zertifizierung": "Genfer Siegel, ab 2009 Patek Philippe Siegel",
    "funktionen": "Stunden, Minuten, Sekunden, Datum",
    "krone": "verschraubt",
-   "wasserdicht": "120 m",
+   "wasserdicht": "30 m",
    "band": "Composite-Band »Tropical«",
    "schliesse": "Aquanaut-Faltschließe",
    "zifferblatt_optionen": "Schwarz, Würfelmuster"
@@ -10070,7 +10070,7 @@
   },
   "oyster-perpetual|124300": {
    "ref": "124300",
-   "produktion": "seit 2020",
+   "produktion": "2020–2025",
    "durchmesser": "41 mm",
    "gehaeuse": "Oystersteel (904L)",
    "glas": "Saphir",
@@ -12563,7 +12563,7 @@
    "leuchtmasse": "Chromalight (blau)",
    "band": "Oyster-Band, Oystersteel/Everose",
    "schliesse": "Oysterlock-Faltschließe mit Easylink",
-   "produktion": "seit 2012"
+   "produktion": "2011–2024"
   },
   "yacht-master-ii|116688": {
    "ref": "116688",
