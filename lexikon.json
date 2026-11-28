@@ -765,7 +765,7 @@
   "s": "Ein zusätzlicher 24-Stunden-Zeiger zeigt eine zweite Zeitzone an.",
   "b": [
    "Der GMT-Zeiger umrundet das Zifferblatt einmal pro Tag. Zusammen mit einer 24-Stunden-Skala auf der Lünette oder dem Zifferblatt lässt sich so eine zweite Ortszeit ablesen, etwa die Zeit zu Hause während einer Reise.",
-   "Die Rolex GMT-Master wurde gemeinsam mit Pan Am entwickelt. Ihre rot-blaue »Pepsi«-Lünette trennt Tag (rot) und Nacht (blau); bei der ersten Referenz 6542 bestand die Einlage aus Bakelit, später aus Aluminium und seit 2007 aus Keramik.",
+   "Die Rolex GMT-Master wurde gemeinsam mit Pan Am entwickelt. Ihre rot-blaue »Pepsi«-Lünette trennt Tag (rot) und Nacht (blau); bei der ersten Referenz 6542 bestand die Einlage aus Bakelit, später aus Aluminium und seit 2014 aus Keramik.",
    "1983 kam mit der GMT-Master II (Ref. 16760, wegen ihres breiten Gehäuses »Fat Lady« genannt) die erste Version mit unabhängig verstellbarem Stundenzeiger. Beim »Reise-GMT« springt der Stundenzeiger in Ein-Stunden-Schritten, während der 24-Stunden-Zeiger die Heimatzeit zeigt; Vielreisende schätzen das, weil sich die Ortszeit ohne Anhalten des Werks anpassen lässt. Beim »Office-GMT« wird der 24-Stunden-Zeiger einzeln verstellt. Heute bieten viele Hersteller solche Komplikationen, etwa Tudor (Black Bay GMT), Omega (Aqua Terra GMT) oder Grand Seiko."
   ],
   "f": [
@@ -1242,7 +1242,7 @@
   ],
   "x": [
    "Edelstahl lässt sich polieren und satinieren, was den Kontrast auf vielen Gehäusen erzeugt.",
-   "Edelstahl ist leicht magnetisch; Weicheisen-Innengehäuse schützen deshalb zusätzlich vor Magnetfeldern."
+   "Edelstahl 316L ist praktisch unmagnetisch und schirmt nicht ab; Weicheisen-Innengehäuse schützen deshalb vor Magnetfeldern."
   ]
  },
  {
@@ -1753,7 +1753,7 @@
    ],
    [
     "Was das in der Praxis bringt",
-    "Weil weniger Öl altern und verharzen kann, bleibt der Gang über die Jahre stabiler, und Omega gibt längere Serviceintervalle an. Die Fertigung ist allerdings anspruchsvoll; Omega brauchte nach dem Erwerb der Rechte 1999 mehrere Jahre, bis die Hemmung in großer Stückzahl zuverlässig lief."
+    "Weil weniger Öl altern und verharzen kann, bleibt der Gang über die Jahre stabiler, und Omega gibt längere Serviceintervalle an. Die Fertigung ist allerdings anspruchsvoll; Omega brauchte nach der Markteinführung 1999 mehrere Jahre, bis die Hemmung in großer Stückzahl zuverlässig lief."
    ]
   ]
  },
@@ -1877,7 +1877,7 @@
    "dc": "Zentralrotor und Mikrorotor im Vergleich, seitlich betrachtet."
   },
   "g": [
-   "1954 stellte Büren mit dem Intra-matic das erste Automatikwerk mit Mikrorotor vor und ließ sich ein solches Werk als »Super Slender« patentieren. Ein Jahr später folgte Universal Genève mit dem Kaliber 138 SS im Polerouter, dessen Gehäuse Gérald Genta entworfen hatte.",
+   "1954 stellte Büren mit dem Intra-matic das erste Automatikwerk mit Mikrorotor vor und ließ sich ein solches Werk als »Super Slender« patentieren. Ein Jahr später folgte Universal Genève mit dem Mikrorotor-Kaliber 215 im Polerouter, dessen Gehäuse Gérald Genta entworfen hatte.",
    "In den 1960er- und 1970er-Jahren fand das Konzept weitere Verbreitung: Heuer verwendete es 1969 im Chronomatic-Kaliber 11, Patek Philippe ab 1977 für das besonders flache Automatikwerk Kaliber 240, das bis heute gebaut wird."
   ],
   "how": [
@@ -1905,7 +1905,7 @@
    "Silizium ist leicht, hart, nicht magnetisch und braucht keine Schmierung. Bauteile daraus werden nicht gestanzt oder gefräst, sondern ähnlich wie Computerchips aus Siliziumscheiben herausgeätzt. So entstehen Formen mit einer Genauigkeit im Bereich von Mikrometern.",
    "Weil Silizium nicht magnetisch ist, reagieren Uhren mit Silizium-Spirale kaum auf die Magnetfelder im Alltag, ein zentraler Vorteil gegenüber Stahl- oder Nivarox-Spiralen. Ein Nachteil ist, dass solche Teile beim Uhrmacher nicht nachbearbeitet, sondern nur ausgetauscht werden können.",
    "Technisch entstehen Siliziumteile durch Photolithographie und Ätzen (DRIE-Verfahren) aus Wafern. Die Teile sind nahezu gewichtslos, allerdings spröde und brechen bei Stößen, daher werden sie sorgfältig befestigt.",
-   "Patek Philippe entwickelte mit Pulsomax (2005) ein Silizium-Ankerrad und mit Spiromax (2006) eine Silizium-Spirale. Omega nutzt die Si14-Spirale, Breguet die Magnetic-Pivot-Technologie, Rolex hat die Syloxi-Spirale aus Silizium mit Oxidschicht, die Temperaturschwankungen ausgleicht."
+   "Patek Philippe stellte 2005 ein Silinvar-Ankerrad, mit Pulsomax (2008) eine ganze Hemmung und mit Spiromax (2006) eine Silizium-Spirale. Omega nutzt die Si14-Spirale, Breguet die Magnetic-Pivot-Technologie, Rolex hat die Syloxi-Spirale aus Silizium mit Oxidschicht, die Temperaturschwankungen ausgleicht."
   ],
   "f": [
    [
@@ -2578,7 +2578,7 @@
   "s": "Was eine Uhr erfüllen muss, um die geschützte Herkunftsbezeichnung tragen zu dürfen.",
   "b": [
    "»Swiss Made« auf dem Zifferblatt ist eine gesetzlich geschützte Angabe. Seit 2017 gelten strengere Regeln: Mindestens 60 Prozent der Herstellungskosten der ganzen Uhr müssen in der Schweiz anfallen. Das Werk muss ein Schweizer Werk sein, die Uhr muss in der Schweiz zusammengesetzt, eingeschalt und endkontrolliert werden, und auch die technische Entwicklung muss in der Schweiz stattfinden.",
-   "Vor 2017 bezog sich die 60-Prozent-Regel nur auf das Werk. Andere Teile wie Gehäuse, Zifferblatt oder Band durften ohne Einschränkung aus dem Ausland kommen. Die neuen Regeln sollen den Ruf der Schweizer Uhr schützen.",
+   "Vor 2017 galt nur für das Werk eine 50-Prozent-Regel. Andere Teile wie Gehäuse, Zifferblatt oder Band durften ohne Einschränkung aus dem Ausland kommen. Die neuen Regeln sollen den Ruf der Schweizer Uhr schützen.",
    "Die Regeln stehen in einer Verordnung zum Markenschutzgesetz.",
    "Für den Ortsnamen »Glashütte« gilt eine eigene Regel: Mindestens 50 Prozent der Wertschöpfung müssen in Glashütte anfallen. »Made in Germany« folgt dagegen allgemeinen Herkunftsregeln.",
    "Wer »Swiss Made« kaufen will, sollte den Unterschied zu »Swiss Movement« oder »Swiss Parts« kennen: »Swiss Movement« bedeutet nur, dass das Werk schweizerisch ist, nicht die ganze Uhr."
@@ -2673,7 +2673,7 @@
    "Abraham-Louis Breguet wurde 1747 in Neuenburg in der Schweiz geboren und arbeitete den größten Teil seines Lebens in Paris. Zu seinen Kunden gehörten Königin Marie Antoinette, Napoleon und zahlreiche europäische Fürsten.",
    "Breguet erfand oder verbesserte eine Vielzahl von Bauteilen: 1790 einen Stoßschutz für die Unruh, den er »Pare-chute« nannte, 1795 die nach ihm benannte Breguet-Spirale mit hochgezogener Endkurve und 1801 das Tourbillon. Seine schlanken Zeiger mit hohlem Ring und seine Guilloché-Zifferblätter sind bis heute als Breguet-Zeiger und Breguet-Ziffern bekannt.",
    "Für Caroline Murat, die Königin von Neapel, fertigte er ab 1810 eine der ersten bekannten Armbanduhren. Seine berühmteste Uhr ist die »Marie Antoinette« mit allen damals bekannten Komplikationen. Sie wurde 1783 in Auftrag gegeben und erst 1827 nach seinem Tod fertiggestellt. Breguet starb 1823 in Paris.",
-   "Zu seinen Erfindungen zählen auch die selbstaufziehende Taschenuhr (Perpétuelle, 1780er-Jahre), die Montre à tact, die man im Dunkeln durch Ertasten der Zeit ablesen konnte, und die Souscription-Uhr, die nur einen Zeiger besaß und ab 1790 gegen Vorauszahlung verkauft wurde. Für die französische Marine baute er Schiffschronometer.",
+   "Zu seinen Erfindungen zählen auch die selbstaufziehende Taschenuhr (Perpétuelle, 1780er-Jahre), die Montre à tact, die man im Dunkeln durch Ertasten der Zeit ablesen konnte, und die Souscription-Uhr, die nur einen Zeiger besaß und ab 1796 gegen Vorauszahlung verkauft wurde. Für die französische Marine baute er Schiffschronometer.",
    "Breguet signierte seine Zifferblätter mit einer fast unsichtbaren Geheimsignatur gegen Fälschungen. Er war Mitglied des Längenbüros (Bureau des Longitudes). Sein Unternehmen existiert als Marke bis heute und gehört seit 1999 zur Swatch Group."
   ],
   "f": [
@@ -2771,7 +2771,7 @@
    "George Daniels wurde 1926 in London geboren und wuchs in Armut auf. Nach dem Krieg wurde er Uhrmacher und restaurierte zunächst historische Uhren, vor allem von Breguet.",
    "Daniels gehörte zu den wenigen Uhrmachern der Neuzeit, die eine Uhr fast vollständig selbst herstellten, von den Rädern über das Gehäuse bis zum Zifferblatt; er arbeitete dabei nur mit einfachen Werkzeugen und einer Drehbank. Insgesamt entstanden nur wenige Dutzend Uhren. Sein Buch »Watchmaking« von 1981 gilt bis heute als Standardwerk der Uhrmacherei, seine Autobiografie heißt »All in Good Time«.",
    "Seine wichtigste Erfindung ist die Co-Axial-Hemmung, die er 1980 patentieren ließ und die Omega ab 1999 in Serie baute; er sagte oft, dass sie den Beitrag der Uhrmacher zur Zeitmessung weiterführe. Daniels starb 2011 auf der Isle of Man. Sein Schüler Roger W. Smith führt seine Arbeit fort.",
-   "Daniels baute eine Reihe von Armbanduhren mit eigener Handschrift, darunter die Space Traveller (1982) und die Anniversary. Seine Uhren gehören zu den begehrtesten Stücken der modernen Uhrmacherei."
+   "Daniels baute Taschen- und Armbanduhren mit eigener Handschrift, darunter die Taschenuhr Space Traveller (1982) und die Anniversary. Seine Uhren gehören zu den begehrtesten Stücken der modernen Uhrmacherei."
   ],
   "f": [
    [
