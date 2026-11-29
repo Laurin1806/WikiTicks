@@ -399,7 +399,7 @@ td .refart { display: flex; width: max-content; }
 @media (hover: hover) { .dialbox:hover .pcal { opacity: 1; pointer-events: auto; transform: translate(0, -50%) scale(1); transition-delay: 0s; } }
 .dialbox.calopen .pcal { opacity: 1; pointer-events: auto; transform: translate(0, -50%) scale(1); transition-delay: 0s; } /* Kalender fährt aus der Uhr nach rechts heraus */
 .head h1, .head > div > p { transition: opacity .3s ease, visibility 0s linear .4s; transition-delay: .1s, .4s; }
-.head.calshow :is(h1, div > p) { opacity: 0; visibility: hidden; transition: opacity .2s ease, visibility 0s linear .2s; }
+.head.calshow :is(h1, div > p) { opacity: 0; visibility: hidden; transition: none; } /* sofort und in einem Schritt weg, beim Einfahren weich zurück */
  /* Schriftzug weicht den ausfahrenden Kalenderscheiben */
 .pcal .sd { fill: var(--surface); stroke: var(--line); stroke-width: 1.6; }
 .pcal .lb { font-family: Inter, system-ui, sans-serif; font-weight: 600; fill: var(--fg); }
@@ -1467,7 +1467,7 @@ const BRAND_STYLE = {
   "Laco": { s: 6, w: 700, ls: 1.6, o: "" }
 };
 
-const IMGV = "2026113163";
+const IMGV = "2026113164";
 // Leuchtstärke einzelner Bilder (Deckkraft der Leuchtebene nachts), z. B. sehr alte Tritium-Leuchtmasse
 const LUME_OP = {}; // bei neuen Bildern hochzählen (Cache)
 function drawWatch(v = {}, e = null) {
