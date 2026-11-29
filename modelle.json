@@ -14160,7 +14160,8 @@
    "s": "Die antimagnetische Uhr für Ingenieure, später von Gérald Genta zur Sportuhr mit integriertem Band umgestaltet.",
    "b": [
     "IWC stellte die Ingenieur 1955 (Ref. 666) als Spezialuhr für Techniker, Wissenschaftler und andere Menschen in magnetischer Umgebung vor. Ein Weicheisen-Innengehäuse schützte das Werk vor Magnetfeldern bis etwa 1.000 Gauß. Im Inneren arbeitete ein Automatikwerk mit dem effizienten Pellaton-Aufzug.",
-    "1976 gestaltete Gérald Genta die Ingenieur SL (Ref. 1832) neu, als Sportuhr aus Stahl mit integriertem Band und einer Lünette mit fünf Vertiefungen; gebaut wurde sie in Ausführungen mit Quarz, Automatik und Gold. Sie war wegen ihrer Größe zunächst wenig erfolgreich, gilt heute aber als Klassiker. In den 1980er-Jahren gab es kleinere Serien, 1989 erschien eine extrem antimagnetische Version (Ref. 3508), die sogar Magnetfeldern von 500.000 A/m standhielt, rund 6.250 Gauß.",
+    "1976 gestaltete Gérald Genta die Ingenieur SL (Ref. 1832) neu, als Sportuhr aus Stahl mit integriertem Band und einer Lünette mit fünf Vertiefungen; gebaut wurde sie in Ausführungen mit Quarz, Automatik und Gold. Sie war wegen ihrer Größe zunächst wenig erfolgreich, gilt heute aber als Klassiker: Bis 1983 entstanden von der automatischen 1832 nur 598 Exemplare, die meisten aus Stahl. In den 1980er-Jahren gab es kleinere Serien.",
+    "1989 erschien eine extrem antimagnetische Version (Ref. 3508), die sogar Magnetfeldern von 500.000 A/m standhielt, rund 6.250 Gauß. Möglich machte das neben dem Weicheisen-Innengehäuse eine Unruhspirale aus einer Niob-Zirkon-Legierung; das 34-Millimeter-Gehäuse übernahm Gentas Lünette mit fünf Vertiefungen.",
     "2023 kehrte IWC mit der Ingenieur Automatic 40 zu Gentas Entwurf zurück, mit Gitterzifferblatt, verschraubter Lünette und Weicheisenschutz."
    ],
    "cur": "Ingenieur Automatic 40 (IW3289) · seit 2023",
@@ -14193,23 +14194,23 @@
    "refs": [
     [
      "666",
-     "1955–1960er",
+     "1955–1959",
      "36 mm",
-     "85",
+     "852 / 8521",
      "Erste Ingenieur, Pellaton-Aufzug"
     ],
     [
-     "1832 (SL)",
-     "1976–1980er",
+     "1832",
+     "1976–1983",
      "40 mm",
      "8541",
-     "Entwurf von Gérald Genta"
+     "Ingenieur SL, Entwurf von Gérald Genta"
     ],
     [
      "3508",
-     "1989–1990er",
+     "1989–1992",
      "34 mm",
-     "–",
+     "37590",
      "500.000 A/m"
     ],
     [
@@ -14281,6 +14282,10 @@
      "Ingenieur SL von Gérald Genta"
     ],
     [
+     "1983",
+     "Ende der Ingenieur SL nach 598 Exemplaren"
+    ],
+    [
      "1989",
      "Ingenieur mit 500.000 A/m"
     ],
@@ -14296,7 +14301,8 @@
    },
    "bh": [
     "1955: Ref. 666 mit Weicheisenschutz",
-    "1976: Gentas Ingenieur SL und Ref. 3508",
+    "1976: Gentas Ingenieur SL",
+    "1989: Ref. 3508 mit 500.000 A/m",
     "2023: Ingenieur Automatic 40"
    ],
    "bd": [
@@ -14306,7 +14312,7 @@
    "lx": [
     [
      "genta",
-     "1976: Gentas Ingenieur SL und Ref. 3508"
+     "1976: Gentas Ingenieur SL"
     ],
     [
      "antimagnetisch",
@@ -14316,7 +14322,54 @@
    "dial": "Silber",
    "iref": "IW328902",
    "irefs": "hoch",
-   "vy": "1976"
+   "vy": "1976",
+   "var": [
+    {
+     "n": "Ref. 666 AD",
+     "y": "1955–1959",
+     "v": {
+      "img": "assets/watches/iwc-ingenieur-666.jpg"
+     },
+     "dial": "Silber",
+     "iref": "666",
+     "irefs": "mittel",
+     "bd": [
+      "Die Abbildung zeigt eine IWC Ingenieur der ersten Generation im Stil der Referenz 666 AD aus Edelstahl, mit rundem Gehäuse, silbernem Zifferblatt und Datum bei 3 Uhr, an einem Edelstahlband.",
+      "Zu erkennen sind die Aufschrift »International Watch Co Schaffhausen«, der Schriftzug »Ingenieur« mit dem Blitz darunter als Zeichen für den Magnetfeldschutz, aufgesetzte Stabindizes mit Leuchtpunkten und Dauphine-ähnliche Zeiger mit Leuchtmasse."
+     ],
+     "at": "1955: Ref. 666 mit Weicheisenschutz"
+    },
+    {
+     "n": "Ref. 1832 Ingenieur SL",
+     "y": "1976–1983",
+     "v": {
+      "img": "assets/watches/iwc-ingenieur-sl-1832.jpg"
+     },
+     "dial": "Schwarz",
+     "iref": "1832",
+     "irefs": "mittel",
+     "bd": [
+      "Die Abbildung zeigt eine IWC Ingenieur SL Referenz 1832 aus Edelstahl nach dem Entwurf von Gérald Genta, mit schwarzem Zifferblatt, integriertem Band und der Lünette mit fünf Vertiefungen.",
+      "Zu erkennen sind das IWC-Logo bei 12 Uhr, die Aufschrift »Ingenieur SL« mit Blitz, Stabindizes und Stabzeiger mit Leuchtmasse, das Datum bei 3 Uhr und »T Swiss T« am unteren Rand für Tritium-Leuchtmasse."
+     ],
+     "at": "1976: Gentas Ingenieur SL"
+    },
+    {
+     "n": "Ref. 3508 »500.000 A/m«",
+     "y": "1989–1992",
+     "v": {
+      "img": "assets/watches/iwc-ingenieur-3508.jpg"
+     },
+     "dial": "Schwarz",
+     "iref": "3508",
+     "irefs": "mittel",
+     "bd": [
+      "Die Abbildung zeigt eine IWC Ingenieur Referenz 3508 aus Edelstahl mit 34-Millimeter-Gehäuse, schwarzem Zifferblatt, integriertem Band und der Lünette mit fünf Vertiefungen.",
+      "Zu erkennen sind die Aufschrift »Ingenieur Automatic 500.000 A/m«, goldfarbene Stabindizes und Zeiger mit Leuchtmasse, das Datum bei 3 Uhr und »T Swiss Made T« am unteren Rand."
+     ],
+     "at": "1989: Ref. 3508 mit 500.000 A/m"
+    }
+   ]
   },
   {
    "id": "mark-xx",
@@ -35026,7 +35079,10 @@
   "rolex-submariner-116610ln.jpg": "b",
   "patek-philippe-nautilus-5711-olive.jpg": "g",
   "rolex-submariner-6204.jpg": "v",
-  "rolex-submariner-16800-matt.jpg": "v"
+  "rolex-submariner-16800-matt.jpg": "v",
+  "iwc-ingenieur-666.jpg": "v",
+  "iwc-ingenieur-sl-1832.jpg": "v",
+  "iwc-ingenieur-3508.jpg": "v"
  },
  "imgRes": {
   "a-lange-soehne-datograph-rose-gold.jpg": 365,
@@ -35321,7 +35377,10 @@
   "zenith-pilot-type-20.jpg": 756,
   "zodiac-sea-wolf.jpg": 502,
   "rolex-submariner-6204.jpg": 768,
-  "rolex-submariner-16800-matt.jpg": 768
+  "rolex-submariner-16800-matt.jpg": 768,
+  "iwc-ingenieur-666.jpg": 768,
+  "iwc-ingenieur-sl-1832.jpg": 768,
+  "iwc-ingenieur-3508.jpg": 768
  },
  "imgFit": {
   "rolex-submariner-126610ln.jpg": [
@@ -36536,6 +36595,21 @@
    1.016,
    0.0016,
    0.0076
+  ],
+  "iwc-ingenieur-666.jpg": [
+   1.003,
+   0.0228,
+   -0.001
+  ],
+  "iwc-ingenieur-sl-1832.jpg": [
+   1.014,
+   0.0202,
+   0.0449
+  ],
+  "iwc-ingenieur-3508.jpg": [
+   1.027,
+   0.0176,
+   0.0015
   ]
  },
  "referenzen": [

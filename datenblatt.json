@@ -6433,6 +6433,46 @@
    "wasserdicht": "300 m",
    "band": "Oyster-Band",
    "zifferblatt_optionen": "Schwarz, matt, Tritium"
+  },
+  "ingenieur|0": {
+   "ref": "666",
+   "produktion": "1955–1959",
+   "durchmesser": "36 mm",
+   "gehaeuse": "Edelstahl oder Gold, Weicheisen-Innengehäuse",
+   "glas": "Acrylglas",
+   "werk": "Kaliber 852, mit Datum 8521 (Pellaton-Aufzug)",
+   "werktyp": "Automatik",
+   "manufaktur": "Manufakturwerk",
+   "funktionen": "Stunden, Minuten, Sekunden (mit Datum: 666AD)",
+   "antimagnetisch": "80.000 A/m (ca. 1.000 Gauß)",
+   "zifferblatt_optionen": "Silber"
+  },
+  "ingenieur|1": {
+   "ref": "1832 (Ingenieur SL)",
+   "produktion": "1976–1983",
+   "durchmesser": "40 mm",
+   "gehaeuse": "Edelstahl, Weicheisen-Innengehäuse",
+   "luenette": "verschraubt, fünf Vertiefungen",
+   "werk": "Kaliber 8541 ES",
+   "werktyp": "Automatik",
+   "manufaktur": "Manufakturwerk",
+   "funktionen": "Stunden, Minuten, Sekunden, Datum",
+   "band": "integriertes Edelstahlband",
+   "zifferblatt_optionen": "Schwarz, Tritium"
+  },
+  "ingenieur|2": {
+   "ref": "3508 (Ingenieur 500.000 A/m)",
+   "produktion": "1989–1992",
+   "antimagnetisch": "500.000 A/m (ca. 6.250 Gauß)",
+   "werktyp": "Automatik",
+   "funktionen": "Stunden, Minuten, Sekunden, Datum",
+   "band": "integriertes Edelstahlband",
+   "durchmesser": "34 mm",
+   "gehaeuse": "Edelstahl, Weicheisen-Innengehäuse",
+   "luenette": "verschraubt, fünf Vertiefungen",
+   "werk": "Kaliber 37590 (Basis ETA 2892-A2)",
+   "spirale": "Niob-Zirkon",
+   "zifferblatt_optionen": "Schwarz, Tritium"
   }
  },
  "_refs": {
@@ -10379,34 +10419,28 @@
   },
   "ingenieur|666": {
    "ref": "666",
-   "produktion": "1955–1960er",
+   "produktion": "1955–1959",
    "durchmesser": "36 mm",
    "gehaeuse": "Edelstahl oder Gold, Weicheisen-Innengehäuse",
    "glas": "Acrylglas",
-   "werk": "Kaliber 85 (Pellaton-Aufzug)",
+   "werk": "Kaliber 852, mit Datum 8521 (Pellaton-Aufzug)",
    "werktyp": "Automatik",
    "manufaktur": "Manufakturwerk",
-   "funktionen": "Stunden, Minuten, Sekunden (mit Datum: 666AD)"
-  },
-  "ingenieur|1832 (SL)": {
-   "ref": "1832 (Ingenieur SL)",
-   "produktion": "1976–1980er",
-   "durchmesser": "40 mm",
-   "gehaeuse": "Edelstahl, Weicheisen-Innengehäuse",
-   "luenette": "verschraubt, fünf Vertiefungen",
-   "werk": "Kaliber 8541",
-   "werktyp": "Automatik",
-   "manufaktur": "Manufakturwerk",
-   "funktionen": "Stunden, Minuten, Sekunden, Datum",
-   "band": "integriertes Edelstahlband"
+   "funktionen": "Stunden, Minuten, Sekunden (mit Datum: 666AD)",
+   "antimagnetisch": "80.000 A/m (ca. 1.000 Gauß)"
   },
   "ingenieur|3508": {
    "ref": "3508 (Ingenieur 500.000 A/m)",
-   "produktion": "1989–1990er",
+   "produktion": "1989–1992",
    "antimagnetisch": "500.000 A/m (ca. 6.250 Gauß)",
    "werktyp": "Automatik",
    "funktionen": "Stunden, Minuten, Sekunden, Datum",
-   "band": "integriertes Edelstahlband"
+   "band": "integriertes Edelstahlband",
+   "durchmesser": "34 mm",
+   "gehaeuse": "Edelstahl, Weicheisen-Innengehäuse",
+   "luenette": "verschraubt, fünf Vertiefungen",
+   "werk": "Kaliber 37590 (Basis ETA 2892-A2)",
+   "spirale": "Niob-Zirkon"
   },
   "ingenieur|IW3289": {
    "ref": "IW3289",
@@ -14663,6 +14697,18 @@
    "schliesse": "Oysterlock-Faltschließe mit Glidelock",
    "zifferblatt_optionen": "Schwarz",
    "produktion": "seit 2020"
+  },
+  "ingenieur|1832": {
+   "ref": "1832 (Ingenieur SL)",
+   "produktion": "1976–1983",
+   "durchmesser": "40 mm",
+   "gehaeuse": "Edelstahl, Weicheisen-Innengehäuse",
+   "luenette": "verschraubt, fünf Vertiefungen",
+   "werk": "Kaliber 8541 ES",
+   "werktyp": "Automatik",
+   "manufaktur": "Manufakturwerk",
+   "funktionen": "Stunden, Minuten, Sekunden, Datum",
+   "band": "integriertes Edelstahlband"
   }
  },
  "tudor-submariner": {
