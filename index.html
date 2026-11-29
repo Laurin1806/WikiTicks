@@ -314,7 +314,7 @@ td .refart { display: flex; width: max-content; }
 /* Startseite */
 .daily { display: grid; grid-template-columns: minmax(0, 1.6fr) minmax(0, 1fr); gap: 32px; padding: 30px; margin-bottom: 40px; background: var(--surface); border: 1px solid var(--line); border-radius: 14px; }
 .daily.dhero { display: block; position: relative; overflow: hidden; padding: 40px 40px; min-height: 290px; background: var(--surface); }
-.daily.dhero::after { content: ""; position: absolute; top: 0; right: 0; bottom: 0; width: 50%; background: var(--hero) right center / cover no-repeat; -webkit-mask: linear-gradient(90deg, transparent 0%, rgba(0,0,0,.4) 8%, rgba(0,0,0,.85) 16%, #000 22%); mask: linear-gradient(90deg, transparent 0%, rgba(0,0,0,.4) 8%, rgba(0,0,0,.85) 16%, #000 22%); } /* Bild beginnt bei der Kachelmitte */ /* Test-Kachel: Bild rechts, nach links hell auslaufend; nie hochskaliert */
+.daily.dhero::after { content: ""; position: absolute; top: 0; right: 0; bottom: 0; width: 50%; background: var(--hero) right center / cover no-repeat; -webkit-mask: linear-gradient(90deg, transparent 0%, rgba(0,0,0,.08) 8%, rgba(0,0,0,.25) 18%, rgba(0,0,0,.5) 30%, rgba(0,0,0,.78) 42%, rgba(0,0,0,.95) 52%, #000 60%); mask: linear-gradient(90deg, transparent 0%, rgba(0,0,0,.08) 8%, rgba(0,0,0,.25) 18%, rgba(0,0,0,.5) 30%, rgba(0,0,0,.78) 42%, rgba(0,0,0,.95) 52%, #000 60%); background-position: 70% center; } /* Bild ab der Kachelmitte, sehr weicher Übergang, Lupe im Mittelpunkt */ /* Test-Kachel: Bild rechts, nach links hell auslaufend; nie hochskaliert */
 .dhero-txt { position: relative; z-index: 1; max-width: 470px; }
 .daily.dhero h2 { margin: 10px 0 14px; }
 .daily.dhero .lead { font-size: 16.5px; line-height: 1.55; max-width: 380px; }
@@ -1420,7 +1420,7 @@ const BRAND_STYLE = {
   "Laco": { s: 6, w: 700, ls: 1.6, o: "" }
 };
 
-const IMGV = "2026113102";
+const IMGV = "2026113103";
 // Leuchtstärke einzelner Bilder (Deckkraft der Leuchtebene nachts), z. B. sehr alte Tritium-Leuchtmasse
 const LUME_OP = {}; // bei neuen Bildern hochzählen (Cache)
 function drawWatch(v = {}, e = null) {
