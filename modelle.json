@@ -54230,6 +54230,118 @@
    ]
   },
   {
+   "id": "ingenieur-666",
+   "model": "ingenieur",
+   "ref": "666",
+   "alias": [
+    "666 AD",
+    "666 A",
+    "666AD"
+   ],
+   "var": 0,
+   "t": "IWC Ingenieur Ref. 666",
+   "bau": "1955–1959",
+   "cap": "",
+   "s": "Die erste Ingenieur: eine schlichte Automatikuhr mit Pellaton-Aufzug und Weicheisen-Innengehäuse, gebaut für Techniker und Wissenschaftler in starken Magnetfeldern.",
+   "bh": [
+    "1955: Eine Uhr für Ingenieure",
+    "Weicheisen gegen Magnetfelder",
+    "Das Kaliber 852 mit Pellaton-Aufzug",
+    "Gehäuse, Zifferblatt und Blitz",
+    "Nachfolger und Bedeutung",
+    "Echtheit und Zustand"
+   ],
+   "b": [
+    "Mitte der 1950er-Jahre arbeiteten immer mehr Menschen in der Nähe starker Magnetfelder: in Kraftwerken, Labors, an Radargeräten und in der Elektroindustrie. Normale Uhren gingen dort falsch oder blieben stehen. IWC stellte deshalb 1955 die Ingenieur Ref. 666 vor, eine Armbanduhr, die solchen Feldern standhalten sollte. Sie baute auf den Erfahrungen mit der Fliegeruhr Mark 11 auf, die IWC wenige Jahre zuvor für die britische Luftwaffe mit einem Weicheisen-Innengehäuse ausgestattet hatte.",
+    "Den Schutz bildet ein Käfig aus Weicheisen, der das Werk umschließt: Weicheisen leitet die Feldlinien um das Werk herum, sodass Unruh und Spirale kaum beeinflusst werden. Die Ingenieur hielt so Magnetfeldern von rund 80.000 A/m stand, etwa 1.000 Gauß. Bei der Ausführung mit Datum (666 AD) gehört nach verbreiteter Darstellung auch das Zifferblatt zum Weicheisenschutz, bei der Version ohne Datum eine Weicheisenplatte unter dem Zifferblatt.",
+    "Im Inneren arbeitet ein Automatikwerk aus der Kaliberfamilie 85, ohne Datum das Kaliber 852, mit Datum das 8521. Es trägt den Klinkenaufzug, den IWC-Chefkonstrukteur Albert Pellaton entwickelt hatte: Zwei Klinken greifen bei jeder Bewegung des Rotors in ein Rad und ziehen die Feder in beide Drehrichtungen auf. Der Pellaton-Aufzug gilt als besonders wirkungsvoll und verschleißarm; IWC verwendet ihn in weiterentwickelter Form bis heute.",
+    "Das runde Edelstahlgehäuse misst rund 36 Millimeter, hat einen verschraubten Boden und ein gewölbtes Acrylglas; es gab die Uhr auch in Gold. Das Zifferblatt ist schlicht, mit aufgesetzten Stabindizes, Leuchtpunkten und Zeigern mit Leuchtmasse. Unter dem Schriftzug »Ingenieur« steht ein kleiner Blitz, das Zeichen für den Magnetfeldschutz, das die Ingenieur bis heute trägt.",
+    "Auf die 666 folgten in den 1960er-Jahren weitere Referenzen mit rundem Gehäuse, etwa die 866. 1976 gestaltete Gérald Genta die Ingenieur mit der SL (Ref. 1832) völlig neu. Die 666 blieb dennoch die Urform: eine unauffällige Uhr, deren Besonderheit im Inneren liegt, und eine der ersten antimagnetischen Armbanduhren, die in Serie für den Alltag gebaut wurden.",
+    "Bei einer 666 entscheiden Originalität und Zustand über den Wert. Weil das Zifferblatt bei der Datumsausführung Teil des Magnetschutzes ist, wurde es seltener getauscht, doch nachlackierte Blätter (Redials) kommen vor; sie verraten sich an unscharfer Schrift und einem fehlenden oder falsch gezeichneten Blitz. Gesucht sind ungeschliffene Gehäuse und Uhren mit passenden Zeigern und gleichmäßig gealterter Leuchtmasse."
+   ],
+   "vh": [
+    [
+     "Ohne Datum: Ref. 666 A",
+     "Die Ausführung ohne Datumsfenster mit dem Kaliber 852."
+    ],
+    [
+     "Gold",
+     "Neben Edelstahl gab es Gehäuse aus Gelb- oder Roségold."
+    ],
+    [
+     "Nachfolgerin: Ref. 1832",
+     "Die Ingenieur SL von Gérald Genta, 1976.",
+     "ingenieur-1832"
+    ]
+   ],
+   "m": [
+    "Rund 36 mm, rundes Gehäuse",
+    "Schriftzug »Ingenieur« mit Blitz",
+    "Weicheisen-Innengehäuse",
+    "Kaliber 852 bzw. 8521 mit Pellaton-Aufzug",
+    "Acrylglas"
+   ],
+   "ev": [
+    [
+     "1955",
+     "Vorstellung der Ingenieur Ref. 666"
+    ],
+    [
+     "1960er",
+     "Nachfolgerinnen mit rundem Gehäuse, etwa Ref. 866"
+    ],
+    [
+     "1976",
+     "Neuentwurf als Ingenieur SL von Gérald Genta"
+    ]
+   ],
+   "x": [
+    "Der Blitz unter dem Schriftzug »Ingenieur« ist ein gutes Prüfmerkmal: Form, Länge und Strichstärke unterscheiden sich bei vielen nachlackierten Zifferblättern vom Original. Wichtig ist außerdem, dass Weicheisenkäfig und Werkhalter vorhanden sind; bei Revisionen gingen sie gelegentlich verloren, und ohne sie ist die Uhr nicht mehr antimagnetisch."
+   ],
+   "f": [
+    [
+     "Bauzeit",
+     "1955–1959"
+    ],
+    [
+     "Gehäuse",
+     "36 mm, Edelstahl oder Gold"
+    ],
+    [
+     "Kaliber",
+     "852, mit Datum 8521, Automatik (Pellaton-Aufzug)"
+    ],
+    [
+     "Magnetfeldschutz",
+     "Weicheisen-Innengehäuse, rund 80.000 A/m"
+    ],
+    [
+     "Glas",
+     "Acrylglas"
+    ],
+    [
+     "Nachfolger",
+     "1832"
+    ]
+   ],
+   "zeit": [
+    {
+     "m": "milgauss",
+     "c": "Rolex stellte 1956 mit der Milgauss eine eigene antimagnetische Uhr vor."
+    },
+    {
+     "m": "railmaster",
+     "c": "Omegas Railmaster von 1957 war die dritte große antimagnetische Uhr dieser Jahre."
+    }
+   ],
+   "lx": [
+    [
+     "antimagnetisch",
+     "Weicheisen gegen Magnetfelder"
+    ]
+   ]
+  },
+  {
    "id": "ingenieur-iw3289",
    "model": "ingenieur",
    "ref": "IW3289",
