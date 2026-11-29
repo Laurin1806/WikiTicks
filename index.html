@@ -314,12 +314,12 @@ td .refart { display: flex; width: max-content; }
 /* Startseite */
 .daily { display: grid; grid-template-columns: minmax(0, 1.6fr) minmax(0, 1fr); gap: 32px; padding: 30px; margin-bottom: 40px; background: var(--surface); border: 1px solid var(--line); border-radius: 14px; }
 .daily.dhero { display: block; position: relative; overflow: hidden; padding: 40px 40px; min-height: 290px; background: var(--surface); }
-.daily.dhero::after { content: ""; position: absolute; top: 0; right: 0; bottom: 0; width: 60%; background: var(--hero) right center / cover no-repeat; -webkit-mask: linear-gradient(65deg, transparent 0%, transparent 18%, rgba(0,0,0,.3) 32%, rgba(0,0,0,.75) 46%, #000 58%); mask: linear-gradient(65deg, transparent 0%, transparent 18%, rgba(0,0,0,.3) 32%, rgba(0,0,0,.75) 46%, #000 58%); } /* Makroaufnahme: rechts voll, links schräg nach oben rechts ausgeblendet */
+.daily.dhero::after { content: ""; position: absolute; top: 0; right: 0; bottom: 0; width: 60%; background: var(--hero) right center / cover no-repeat; -webkit-mask: linear-gradient(65deg, transparent 0%, transparent 22%, rgba(0,0,0,.05) 30%, rgba(0,0,0,.16) 38%, rgba(0,0,0,.33) 46%, rgba(0,0,0,.55) 54%, rgba(0,0,0,.76) 62%, rgba(0,0,0,.92) 70%, #000 78%); mask: linear-gradient(65deg, transparent 0%, transparent 22%, rgba(0,0,0,.05) 30%, rgba(0,0,0,.16) 38%, rgba(0,0,0,.33) 46%, rgba(0,0,0,.55) 54%, rgba(0,0,0,.76) 62%, rgba(0,0,0,.92) 70%, #000 78%); } /* Makroaufnahme: rechts voll, links schräg nach oben rechts ausgeblendet */
 .dhero-txt { position: relative; z-index: 1; max-width: 470px; }
 .daily.dhero h2 { margin: 10px 0 14px; }
 .daily.dhero .lead { font-size: 16.5px; line-height: 1.55; max-width: 380px; }
 .daily.dhero .go { display: inline-block; margin-top: 16px; }
-@media (max-width: 600px) { .daily.dhero { padding: 28px 22px 250px; background: var(--surface); } .daily.dhero::after { top: auto; height: 260px; width: 100%; background-position: 60% center; -webkit-mask: linear-gradient(160deg, transparent 0%, transparent 12%, rgba(0,0,0,.4) 30%, #000 50%); mask: linear-gradient(160deg, transparent 0%, transparent 12%, rgba(0,0,0,.4) 30%, #000 50%); } }
+@media (max-width: 600px) { .daily.dhero { padding: 28px 22px 250px; background: var(--surface); } .daily.dhero::after { top: auto; height: 260px; width: 100%; background-position: 60% center; -webkit-mask: linear-gradient(180deg, transparent 0%, rgba(0,0,0,.06) 8%, rgba(0,0,0,.2) 18%, rgba(0,0,0,.42) 30%, rgba(0,0,0,.68) 42%, rgba(0,0,0,.9) 54%, #000 64%); mask: linear-gradient(180deg, transparent 0%, rgba(0,0,0,.06) 8%, rgba(0,0,0,.2) 18%, rgba(0,0,0,.42) 30%, rgba(0,0,0,.68) 42%, rgba(0,0,0,.9) 54%, #000 64%); } }
 .daily .kicker { font-family: var(--font-logo); font-size: 15px; letter-spacing: -.01em; color: var(--accent); font-weight: 500; }
 .daily .kicker span { font-family: var(--font-mono); font-size: 12px; }
 .daily .kicker span { color: var(--muted); font-weight: 500; font-family: var(--font-mono); letter-spacing: .02em; text-transform: none; margin-left: 8px; }
@@ -1420,7 +1420,7 @@ const BRAND_STYLE = {
   "Laco": { s: 6, w: 700, ls: 1.6, o: "" }
 };
 
-const IMGV = "2026113106";
+const IMGV = "2026113108";
 // Leuchtstärke einzelner Bilder (Deckkraft der Leuchtebene nachts), z. B. sehr alte Tritium-Leuchtmasse
 const LUME_OP = {}; // bei neuen Bildern hochzählen (Cache)
 function drawWatch(v = {}, e = null) {
