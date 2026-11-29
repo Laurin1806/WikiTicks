@@ -54458,6 +54458,110 @@
    ]
   },
   {
+   "id": "ingenieur-3508",
+   "model": "ingenieur",
+   "ref": "3508",
+   "alias": [],
+   "var": 2,
+   "t": "IWC Ingenieur Ref. 3508 »500.000 A/m«",
+   "bau": "1989–1992",
+   "cap": "",
+   "s": "Die antimagnetischste Ingenieur: 1989 widerstand sie Magnetfeldern von 500.000 A/m – dank Weicheisenkäfig und einer Spirale aus Niob-Zirkon, ein Jahrzehnt bevor Rolex mit Parachrom ähnliche Werkstoffe einführte.",
+   "bh": [
+    "1989: 500.000 A/m",
+    "Niob-Zirkon statt Stahl",
+    "Werk, Gehäuse und Band",
+    "Zifferblatt",
+    "Teuer in der Herstellung",
+    "Echtheit und Zustand"
+   ],
+   "b": [
+    "1989 stellte IWC die Ingenieur Ref. 3508 vor, deren Zifferblatt die Aufschrift »500.000 A/m« trägt. Sie hielt Magnetfeldern dieser Stärke stand, rund 6.250 Gauß, und damit etwa dem Sechsfachen dessen, was die erste Ingenieur von 1955 aushielt. Für eine mechanische Serienuhr war das damals ein außergewöhnlicher Wert.",
+    "Der Weicheisenkäfig allein reichte dafür nicht aus. Entscheidend war die Unruhspirale aus einer Legierung von Niob und Zirkon, die sich von Magnetfeldern kaum beeinflussen lässt. Erst rund ein Jahrzehnt später führte Rolex mit der Parachrom-Spirale eine ebenfalls auf Niob beruhende Spirale ein.",
+    "Das Automatikwerk beruht nach Händlerangaben auf dem ETA 2892-A2, das IWC für die 3508 stark abgewandelt und als Kaliber 37590 bezeichnet hat. Das Edelstahlgehäuse misst 34 Millimeter und übernimmt Gentas Gestaltung mit der Lünette mit fünf Vertiefungen und dem integrierten Band, ist aber deutlich kleiner und zierlicher als die Ingenieur SL.",
+    "Die Zifferblätter sind schwarz oder weiß, mit Stabindizes, Leuchtmasse und dem Datum bei 3 Uhr. Unter »Ingenieur Automatic« steht in einer eigenen Zeile »500.000 A/m«, am unteren Rand »T Swiss Made T« für Tritium.",
+    "Die Herstellung der Niob-Zirkon-Spiralen war so aufwendig, dass IWC an der Uhr nach verbreiteter Darstellung kaum etwas verdiente. Gebaut wurde die 3508 nur wenige Jahre, nach Händlerangaben bis etwa 1992 und in rund 950 Exemplaren. Danach kehrte IWC bei der Ingenieur zu herkömmlicheren Werkstoffen zurück.",
+    "Bei einer 3508 sollten Zifferblatt, Zeiger und Band original sein; das integrierte Band ist schwer zu ersetzen. Weil die Niob-Zirkon-Spirale ein Sonderteil ist, gehört eine Revision in die Hände von IWC oder eines erfahrenen Uhrmachers, der die Originalteile erhält."
+   ],
+   "vh": [
+    [
+     "Weißes Zifferblatt",
+     "Neben Schwarz gab es die 3508 mit weißem Zifferblatt."
+    ],
+    [
+     "Vorgängerin: Ref. 1832",
+     "Gentas Ingenieur SL von 1976 mit 40 Millimetern.",
+     "ingenieur-1832"
+    ]
+   ],
+   "m": [
+    "34 mm, integriertes Band",
+    "Lünette mit fünf Vertiefungen",
+    "Aufschrift »500.000 A/m«",
+    "»T Swiss Made T« am unteren Rand",
+    "Spirale aus Niob-Zirkon"
+   ],
+   "ev": [
+    [
+     "1989",
+     "Vorstellung der Ingenieur 500.000 A/m"
+    ],
+    [
+     "um 1992",
+     "Ende der Produktion"
+    ]
+   ],
+   "x": [
+    "Die 3508 ist eine der ersten Serienuhren mit einer amagnetischen Unruhspirale aus Niob und gilt deshalb als technischer Vorläufer heutiger Silizium- und Parachrom-Spiralen. Wer eine kauft, sollte auf einen Revisionsnachweis achten, in dem die originale Spirale bestätigt wird."
+   ],
+   "f": [
+    [
+     "Bauzeit",
+     "1989–1992"
+    ],
+    [
+     "Gehäuse",
+     "34 mm, Edelstahl, Weicheisen-Innengehäuse"
+    ],
+    [
+     "Kaliber",
+     "37590, Automatik (Basis ETA 2892-A2)"
+    ],
+    [
+     "Magnetfeldschutz",
+     "500.000 A/m, Niob-Zirkon-Spirale"
+    ],
+    [
+     "Funktionen",
+     "Stunden, Minuten, Sekunden, Datum"
+    ],
+    [
+     "Vorgänger",
+     "1832"
+    ]
+   ],
+   "zeit": [
+    {
+     "m": "milgauss",
+     "c": "Die Rolex Milgauss setzte später auf eine Parachrom-Spirale."
+    },
+    {
+     "m": "aqua-terra",
+     "c": "Omega erreichte 2013 mit amagnetischen Werkstoffen 15.000 Gauß."
+    }
+   ],
+   "lx": [
+    [
+     "antimagnetisch",
+     "1989: 500.000 A/m"
+    ],
+    [
+     "unruhspirale",
+     "Niob-Zirkon statt Stahl"
+    ]
+   ]
+  },
+  {
    "id": "ingenieur-iw3289",
    "model": "ingenieur",
    "ref": "IW3289",
