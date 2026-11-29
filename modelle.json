@@ -54342,6 +54342,122 @@
    ]
   },
   {
+   "id": "ingenieur-1832",
+   "model": "ingenieur",
+   "ref": "1832",
+   "alias": [
+    "1832 (SL)",
+    "9232"
+   ],
+   "var": 1,
+   "t": "IWC Ingenieur SL Ref. 1832",
+   "bau": "1976–1983",
+   "cap": "",
+   "s": "Gérald Gentas Ingenieur SL: eine Stahlsportuhr mit integriertem Band und fünf Vertiefungen in der Lünette – 1976 ein Misserfolg mit nur 598 Exemplaren, heute ein gesuchter Klassiker.",
+   "bh": [
+    "1976: Gentas Neuentwurf",
+    "Gehäuse, Lünette und Band",
+    "Das Kaliber 8541 ES",
+    "Zifferblatt",
+    "598 Exemplare und ein späterer Ruhm",
+    "Echtheit und Zustand"
+   ],
+   "b": [
+    "Nach der Royal Oak (1972) und der Nautilus (1976) entwarf Gérald Genta auch für IWC eine Luxus-Sportuhr aus Stahl. 1976 erschien die Ingenieur SL, Ref. 1832, die den Magnetfeldschutz der alten Ingenieur mit einem völlig neuen Äußeren verband. »SL« steht nach verbreiteter Deutung für »Steel Line«. Wegen ihres 40-Millimeter-Gehäuses, für die damalige Zeit sehr groß, bekam sie den Beinamen »Jumbo«.",
+    "Das Gehäuse aus Edelstahl geht ohne Bandanstöße in ein integriertes Gliederband über. Die flache, verschraubte Lünette trägt fünf Vertiefungen, die an Schraubenköpfe erinnern und zum Erkennungszeichen der Ingenieur wurden. Unter dem Gehäuse liegt wie bei der ersten Ingenieur ein Weicheisen-Innengehäuse als Schutz gegen Magnetfelder.",
+    "Im Inneren arbeitet das Automatikkaliber 8541 ES aus der Pellaton-Familie, mit Datum und Sekundenstopp. Das Kürzel ES weist nach IWC auf zusätzliche antimagnetische Bauteile und eine Stoßdämpfung des Werks hin. Neben der Automatik bot IWC die Ingenieur SL im Lauf der Jahre in mehreren Referenzen und Metallen an, darunter auch Quarzausführungen.",
+    "Das Zifferblatt ist meist schwarz oder silbern, mit Stabindizes und Stabzeigern mit Tritium-Leuchtmasse, dem Datum bei 3 Uhr und dem IWC-Logo bei 12 Uhr. Darunter steht »Ingenieur SL« mit dem Blitz, am unteren Rand »T Swiss T« für Tritium.",
+    "Die Ingenieur SL verkaufte sich schlecht: Bis zum Ende der Produktion 1983 entstanden von der automatischen 1832 nur 598 Exemplare, davon nach Händlerangaben 543 aus Stahl und 55 aus Gelbgold. IWC selbst nannte sie später ihren »brillantesten Misserfolg«. Heute ist sie deutlich seltener als Royal Oak und Nautilus aus derselben Zeit, gilt als eine der drei großen Stahlsportuhren von Genta und war das Vorbild für die Ingenieur Automatic 40 von 2023.",
+    "Wegen der kleinen Auflage sind originale Exemplare selten. Wichtig sind ein vollständiges Originalband, weil Glieder des integrierten Bandes schwer zu ersetzen sind, eine unbeschädigte Lünette mit sauberen Vertiefungen und ein Zifferblatt mit gleichmäßig gealterter Tritium-Leuchtmasse. Polierte Gehäuse verlieren die scharfen Kanten zwischen satinierten und polierten Flächen."
+   ],
+   "vh": [
+    [
+     "Gelbgold: Ref. 9232",
+     "Die Goldausführung der Ingenieur SL, nach Händlerangaben nur 55-mal gebaut."
+    ],
+    [
+     "Vorgängerin: Ref. 666",
+     "Die erste Ingenieur von 1955 mit rundem Gehäuse.",
+     "ingenieur-666"
+    ],
+    [
+     "Nachfolgerin: Ref. 3508",
+     "Die 34-Millimeter-Ingenieur mit 500.000 A/m von 1989.",
+     "ingenieur-3508"
+    ]
+   ],
+   "m": [
+    "40 mm, integriertes Band",
+    "Lünette mit fünf Vertiefungen",
+    "IWC-Logo bei 12 Uhr, »Ingenieur SL« mit Blitz",
+    "»T Swiss T« am unteren Rand",
+    "Kaliber 8541 ES"
+   ],
+   "ev": [
+    [
+     "1976",
+     "Vorstellung der Ingenieur SL Ref. 1832"
+    ],
+    [
+     "1983",
+     "Ende der Produktion nach 598 Exemplaren"
+    ],
+    [
+     "2023",
+     "Ingenieur Automatic 40 nach Gentas Entwurf"
+    ]
+   ],
+   "x": [
+    "Weil nur 598 automatische 1832 entstanden, lohnt der Blick auf die Seriennummer und die Papiere; IWC führt ein Archiv, das Herkunftsauszüge ausstellt. Auf Auktionen tauchen auch Uhren auf, deren Band aus Teilen späterer Ingenieur-Generationen ergänzt wurde – die Glieder der 1832 sind breiter und anders gegliedert."
+   ],
+   "f": [
+    [
+     "Bauzeit",
+     "1976–1983"
+    ],
+    [
+     "Gehäuse",
+     "40 mm, Edelstahl, Weicheisen-Innengehäuse"
+    ],
+    [
+     "Kaliber",
+     "8541 ES, Automatik (Pellaton-Aufzug)"
+    ],
+    [
+     "Funktionen",
+     "Stunden, Minuten, Sekunden, Datum"
+    ],
+    [
+     "Stückzahl",
+     "598 (Automatik)"
+    ],
+    [
+     "Vorgänger / Nachfolger",
+     "666 / 3508"
+    ]
+   ],
+   "zeit": [
+    {
+     "m": "royal-oak",
+     "c": "Gentas Royal Oak von 1972 war die erste der großen Stahlsportuhren."
+    },
+    {
+     "m": "nautilus",
+     "c": "Die Nautilus erschien im selben Jahr wie die Ingenieur SL."
+    }
+   ],
+   "lx": [
+    [
+     "genta",
+     "1976: Gentas Neuentwurf"
+    ],
+    [
+     "stahlsportuhr",
+     "1976: Gentas Neuentwurf"
+    ]
+   ]
+  },
+  {
    "id": "ingenieur-iw3289",
    "model": "ingenieur",
    "ref": "IW3289",
