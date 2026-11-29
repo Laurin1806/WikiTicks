@@ -314,7 +314,7 @@ td .refart { display: flex; width: max-content; }
 /* Startseite */
 .daily { display: grid; grid-template-columns: minmax(0, 1.6fr) minmax(0, 1fr); gap: 32px; padding: 30px; margin-bottom: 40px; background: var(--surface); border: 1px solid var(--line); border-radius: 14px; }
 .daily.dhero { display: block; position: relative; overflow: hidden; padding: 40px 40px; min-height: 290px; background: var(--surface); }
-.daily.dhero::after { content: ""; position: absolute; top: 0; right: 0; bottom: 0; width: 60%; background: var(--hero) right center / cover no-repeat; -webkit-mask: linear-gradient(90deg, transparent 0%, rgba(0,0,0,.25) 12%, rgba(0,0,0,.7) 26%, #000 38%), linear-gradient(65deg, transparent 0%, transparent 22%, rgba(0,0,0,.05) 30%, rgba(0,0,0,.16) 38%, rgba(0,0,0,.33) 46%, rgba(0,0,0,.55) 54%, rgba(0,0,0,.76) 62%, rgba(0,0,0,.92) 70%, #000 78%); -webkit-mask-composite: source-in; mask: linear-gradient(90deg, transparent 0%, rgba(0,0,0,.25) 12%, rgba(0,0,0,.7) 26%, #000 38%), linear-gradient(65deg, transparent 0%, transparent 22%, rgba(0,0,0,.05) 30%, rgba(0,0,0,.16) 38%, rgba(0,0,0,.33) 46%, rgba(0,0,0,.55) 54%, rgba(0,0,0,.76) 62%, rgba(0,0,0,.92) 70%, #000 78%); mask-composite: intersect; } /* zweite, waagerechte Maske: linker Bildrand nie sichtbar, bei jeder Kachelbreite */ /* Makroaufnahme: rechts voll, links schräg nach oben rechts ausgeblendet */
+.daily.dhero::after { content: ""; position: absolute; top: 0; right: 0; bottom: 0; width: 60%; background: var(--hero) right center / cover no-repeat; -webkit-mask: linear-gradient(90deg, transparent 0%, transparent 6%, rgba(0,0,0,.06) 14%, rgba(0,0,0,.18) 22%, rgba(0,0,0,.36) 30%, rgba(0,0,0,.58) 38%, rgba(0,0,0,.8) 46%, rgba(0,0,0,.94) 54%, #000 62%), linear-gradient(65deg, transparent 0%, transparent 22%, rgba(0,0,0,.05) 30%, rgba(0,0,0,.16) 38%, rgba(0,0,0,.33) 46%, rgba(0,0,0,.55) 54%, rgba(0,0,0,.76) 62%, rgba(0,0,0,.92) 70%, #000 78%); -webkit-mask-composite: source-in; mask: linear-gradient(90deg, transparent 0%, transparent 6%, rgba(0,0,0,.06) 14%, rgba(0,0,0,.18) 22%, rgba(0,0,0,.36) 30%, rgba(0,0,0,.58) 38%, rgba(0,0,0,.8) 46%, rgba(0,0,0,.94) 54%, #000 62%), linear-gradient(65deg, transparent 0%, transparent 22%, rgba(0,0,0,.05) 30%, rgba(0,0,0,.16) 38%, rgba(0,0,0,.33) 46%, rgba(0,0,0,.55) 54%, rgba(0,0,0,.76) 62%, rgba(0,0,0,.92) 70%, #000 78%); mask-composite: intersect; } /* zweite, waagerechte Maske: linker Bildrand nie sichtbar, bei jeder Kachelbreite */ /* Makroaufnahme: rechts voll, links schräg nach oben rechts ausgeblendet */
 .dhero-txt { position: relative; z-index: 1; max-width: 470px; }
 .daily.dhero h2 { margin: 10px 0 14px; }
 .daily.dhero .lead { font-size: 16.5px; line-height: 1.55; max-width: 380px; }
@@ -1421,7 +1421,7 @@ const BRAND_STYLE = {
   "Laco": { s: 6, w: 700, ls: 1.6, o: "" }
 };
 
-const IMGV = "2026113110";
+const IMGV = "2026113111";
 // Leuchtstärke einzelner Bilder (Deckkraft der Leuchtebene nachts), z. B. sehr alte Tritium-Leuchtmasse
 const LUME_OP = {}; // bei neuen Bildern hochzählen (Cache)
 function drawWatch(v = {}, e = null) {
