@@ -4137,16 +4137,13 @@
   ],
   "fig": {
    "m": [
-    "speedmaster",
     "speedmaster"
    ],
    "mc": [
-    "Heutige Speedmaster Professional",
-    "Erste Speedmaster von 1957 (CK2915)"
+    "Heutige Speedmaster Professional"
    ],
    "img": [
-    null,
-    "assets/watches/omega-speedmaster-ck2915-broad-arrow.jpg"
+    null
    ]
   }
  },
