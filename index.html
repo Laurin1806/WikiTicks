@@ -800,7 +800,7 @@ article .curbox { margin-top: 10px; }
 .pc-row:not(.pc-axis) .pc-track { height: 34px; } /* zwei Linien: oben Listenpreise, unten Gebrauchtpreis */
 .pc-track .pc-ll { top: 30%; } .pc-track .pc-lu { top: 74%; }
 .pc-bl { top: 30% !important; background: var(--muted) !important; opacity: .5 !important; } .pc-bu { top: 74% !important; }
-.pc-track .pc-ex.pc-ll { opacity: 1; width: 11px; height: 11px; background: var(--surface); border-color: var(--muted); } .pc-track .pc-ex b { opacity: 0; transition: opacity .15s; } .pc-hit:hover ~ .pc-ex b, .pc-hit:focus ~ .pc-ex b { opacity: 1; } .pc-hit:hover ~ .pc-ex.pc-ll, .pc-hit:focus ~ .pc-ex.pc-ll { border-color: var(--accent); } /* weitere Listenpreise: immer auf der Höhe des ersten Listenpreises, Beschriftung beim Überfahren */ .pc-track .pc-ex.pc-lu { opacity: 1; width: 11px; height: 11px; background: var(--accent-soft); border-color: var(--accent); } /* Gebrauchtpreis-Zwischenpunkte (Auktionen) auf der unteren Linie */
+.pc-track .pc-ex.pc-ll { opacity: 1; width: 11px; height: 11px; background: var(--surface); border-color: var(--muted); } .pc-track .pc-ex b { opacity: 0; transition: opacity .15s; } .pc-track .pc-hit.pc-hl { top: 30%; height: 16px; margin-top: -8px; } .pc-track .pc-hit.pc-hu { top: 74%; height: 16px; margin-top: -8px; } .pc-hl:hover ~ .pc-ex.pc-ll b, .pc-hl:focus ~ .pc-ex.pc-ll b, .pc-hu:hover ~ .pc-ex.pc-lu b, .pc-hu:focus ~ .pc-ex.pc-lu b { opacity: 1; } .pc-hl:hover ~ .pc-ex.pc-ll, .pc-hl:focus ~ .pc-ex.pc-ll { border-color: var(--accent); } /* weitere Listenpreise: immer auf der Höhe des ersten Listenpreises, Beschriftung beim Überfahren */ .pc-track .pc-ex.pc-lu { opacity: 1; width: 11px; height: 11px; background: var(--accent-soft); border-color: var(--accent); } /* Gebrauchtpreis-Zwischenpunkte (Auktionen) auf der unteren Linie */
 .pc-grid { position: absolute; top: 2px; bottom: 2px; width: 1px; background: var(--line); }
 .pc-bar { position: absolute; top: 50%; height: 2px; margin-top: -1px; background: var(--accent); opacity: .45; }
 .pc-dot { position: absolute; top: 50%; width: 12px; height: 12px; border-radius: 50%; transform: translate(-50%, -50%); box-shadow: 0 0 0 2px var(--surface); display: inline-block; }
@@ -1491,7 +1491,7 @@ const BRAND_STYLE = {
   "Laco": { s: 6, w: 700, ls: 1.6, o: "" }
 };
 
-const IMGV = "2026122306";
+const IMGV = "2026122307";
 // Leuchtstärke einzelner Bilder (Deckkraft der Leuchtebene nachts), z. B. sehr alte Tritium-Leuchtmasse
 const LUME_OP = {}; // bei neuen Bildern hochzählen (Cache)
 function drawWatch(v = {}, e = null) {
@@ -3095,7 +3095,11 @@ function priceChart(pr, refs) {
     return `<div class="pc-row">
       <div class="pc-ref"><b>${esc(r.ref)}</b><span>${r.yr && !r.nl ? `Baujahr ${esc(r.yr)} → ` : ""}${esc(r.nl)}${r.nl && r.ul ? " → " : ""}${esc(r.ul)}</span></div>
       <div class="pc-track">${ticks.map(t => `<i class="pc-grid" style="left:${X(t)}%"></i>`).join("")}
-        ${r.ex.length ? (() => { const vs = [r.nv, r.uv, ...r.ex.map(e => e.v)].filter(v => v != null), lo = X(Math.min(...vs)), hi = X(Math.max(...vs)); return `<i class="pc-hit" tabindex="0" style="left:calc(${lo}% - 6px);width:calc(${(hi - lo).toFixed(2)}% + 12px)"></i>`; })() : ""}
+        ${(() => { // zwei Fühlflächen: über der Listenpreis-Linie nur Listenpreise beschriften, über der Gebrauchtpreis-Linie nur Marktwerte
+          const hit = (vs, cls) => { vs = vs.filter(v => v != null); if (vs.length < 2) return ""; const lo = X(Math.min(...vs)), hi = X(Math.max(...vs)); return `<i class="pc-hit ${cls}" tabindex="0" style="left:calc(${lo}% - 6px);width:calc(${(hi - lo).toFixed(2)}% + 12px)"></i>`; };
+          const au = e => /Auktion/i.test(e.l);
+          return hit([r.nv, ...r.ex.filter(e => !au(e)).map(e => e.v)], "pc-hl") + hit([r.nv, r.uv, ...r.ex.filter(au).map(e => e.v)], "pc-hu");
+        })()}
         ${(() => { // obere Linie: Listenpreise (niedrigster bis höchster), untere Linie: Gebrauchtpreis heute (vom niedrigsten Listenpreis aus)
           const lists = [r.nv, ...r.ex.filter(e => !/Auktion/i.test(e.l)).map(e => e.v)].filter(v => v != null), lo = lists.length ? Math.min(...lists) : null, hi = lists.length ? Math.max(...lists) : null;
           const bar = (a, b, cls) => `<i class="pc-bar ${cls}" style="left:${X(Math.min(a, b))}%;width:${(X(Math.max(a, b)) - X(Math.min(a, b))).toFixed(2)}%"></i>`;
