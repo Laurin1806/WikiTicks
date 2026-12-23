@@ -800,7 +800,7 @@ article .curbox { margin-top: 10px; }
 .pc-row:not(.pc-axis) .pc-track { height: 34px; } /* zwei Linien: oben Listenpreise, unten Gebrauchtpreis */
 .pc-track .pc-ll { top: 30%; } .pc-track .pc-lu { top: 74%; }
 .pc-bl { top: 30% !important; background: var(--muted) !important; opacity: .5 !important; } .pc-bu { top: 74% !important; }
-.pc-step { width: 8px; height: 8px; background: var(--surface); border: 2px solid var(--muted); box-sizing: border-box; box-shadow: none; top: 30%; }
+.pc-track .pc-ex.pc-ll { opacity: 1; width: 11px; height: 11px; background: var(--surface); border-color: var(--muted); } .pc-track .pc-ex b { opacity: 0; transition: opacity .15s; } .pc-hit:hover ~ .pc-ex b, .pc-hit:focus ~ .pc-ex b { opacity: 1; } .pc-hit:hover ~ .pc-ex.pc-ll, .pc-hit:focus ~ .pc-ex.pc-ll { border-color: var(--accent); } /* weitere Listenpreise: immer auf der Höhe des ersten Listenpreises, Beschriftung beim Überfahren */
 .pc-grid { position: absolute; top: 2px; bottom: 2px; width: 1px; background: var(--line); }
 .pc-bar { position: absolute; top: 50%; height: 2px; margin-top: -1px; background: var(--accent); opacity: .45; }
 .pc-dot { position: absolute; top: 50%; width: 12px; height: 12px; border-radius: 50%; transform: translate(-50%, -50%); box-shadow: 0 0 0 2px var(--surface); display: inline-block; }
@@ -1491,7 +1491,7 @@ const BRAND_STYLE = {
   "Laco": { s: 6, w: 700, ls: 1.6, o: "" }
 };
 
-const IMGV = "2026122304";
+const IMGV = "2026122305";
 // Leuchtstärke einzelner Bilder (Deckkraft der Leuchtebene nachts), z. B. sehr alte Tritium-Leuchtmasse
 const LUME_OP = {}; // bei neuen Bildern hochzählen (Cache)
 function drawWatch(v = {}, e = null) {
@@ -3100,7 +3100,6 @@ function priceChart(pr, refs) {
           const lists = [r.nv, ...r.ex.filter(e => !/Auktion/i.test(e.l)).map(e => e.v)].filter(v => v != null), lo = lists.length ? Math.min(...lists) : null, hi = lists.length ? Math.max(...lists) : null;
           const bar = (a, b, cls) => `<i class="pc-bar ${cls}" style="left:${X(Math.min(a, b))}%;width:${(X(Math.max(a, b)) - X(Math.min(a, b))).toFixed(2)}%"></i>`;
           return (lo != null && hi > lo ? bar(lo, hi, "pc-bl") : "") + (r.uv != null && lo != null ? bar(lo, r.uv, "pc-bu") : "")
-            + r.ex.filter(e => !/Auktion/i.test(e.l)).map(e => `<i class="pc-dot pc-step" style="left:${X(e.v)}%"></i>`).join("")
             + (r.nv != null ? `<i class="pc-dot pc-new pc-ll" style="left:${X(r.nv)}%"></i>` : "")
             + (r.uv != null ? `<i class="pc-dot pc-used pc-lu" style="left:${X(r.uv)}%"></i>` : "");
         })()}
