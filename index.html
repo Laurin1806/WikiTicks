@@ -822,7 +822,7 @@ article .curbox { margin-top: 10px; }
 .pc-hit { position: absolute; top: 50%; height: 24px; margin-top: -12px; min-width: 24px; z-index: 1; cursor: default; outline: none; }
 .pc-track .pc-dot, .pc-track .pc-bar { pointer-events: none; }
 .pc-hit:hover ~ .pc-ex, .pc-hit:focus ~ .pc-ex { opacity: 1; }
-.pc-hit:hover ~ .pc-bar, .pc-hit:focus ~ .pc-bar { opacity: .8; }
+.pc-hl:hover ~ .pc-bl, .pc-hl:focus ~ .pc-bl { opacity: .85 !important; } .pc-hu:hover ~ .pc-bu, .pc-hu:focus ~ .pc-bu { opacity: .8; } /* nur die überfahrene Linie hebt sich hervor */
 .pc-row:hover, .pc-row:focus-within { position: relative; z-index: 3; }
 .pc-tip { position: absolute; left: 50%; bottom: calc(100% + 4px); transform: translateX(-50%); white-space: nowrap; font-size: 12px; padding: 4px 8px; border-radius: 6px; background: var(--fg); color: var(--bg); opacity: 0; pointer-events: none; transition: opacity .15s; }
 .pc-row:hover .pc-tip, .pc-row:focus .pc-tip { opacity: 1; }
@@ -1500,7 +1500,7 @@ const BRAND_STYLE = {
   "Laco": { s: 6, w: 700, ls: 1.6, o: "" }
 };
 
-const IMGV = "2026122314";
+const IMGV = "2026122315";
 // Leuchtstärke einzelner Bilder (Deckkraft der Leuchtebene nachts), z. B. sehr alte Tritium-Leuchtmasse
 const LUME_OP = {}; // bei neuen Bildern hochzählen (Cache)
 function drawWatch(v = {}, e = null) {
